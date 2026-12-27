@@ -15,13 +15,16 @@
   const ba = $('.tg-ba');
   if (ba) $('input', ba).addEventListener('input', (e) => ba.style.setProperty('--p', e.target.value + '%'));
 
-  /* Filtre des réalisations */
+  /* Filtres : réalisations et journal */
   const chips = $$('.tg-chip');
   chips.forEach((c) => c.addEventListener('click', () => {
     chips.forEach((o) => o.setAttribute('aria-pressed', String(o === c)));
-    const re = c.dataset.filter === '*' ? null : new RegExp('Livré, (' + c.dataset.filter + ')');
-    $$('main article').forEach((a) => { a.style.display = !re || re.test(a.textContent) ? '' : 'none'; });
+    const want = c.dataset.filter === '*' ? null : c.dataset.filter.split('|');
+    $$('[data-category]').forEach((a) => { a.hidden = !!want && !want.includes(a.dataset.category); });
   }));
+
+  /* Carrières : « Postuler » choisit le poste dans le formulaire */
+  $$('[data-poste]').forEach((a) => a.addEventListener('click', () => { $('#c-poste').value = a.dataset.poste; }));
 
   /* Simulateur de budget */
   const sim = $('#simulateur');
@@ -73,9 +76,19 @@
     update();
   }
 
-  /* Demande de devis (accueil) */
-  const form = $('#devisForm');
+  /* Demande de devis (accueil et contact) */
+  const form = $('#devisForm, #contactForm');
   if (form) {
+    /* Champs préremplis depuis le simulateur : ?besoin=…&profil=…&msg=… */
+    const q = new URLSearchParams(location.search);
+    const fill = (name, v) => {
+      const el = form.elements[name];
+      if (!el || !v) return;
+      if (el.options && ![...el.options].some((o) => o.value === v)) return;
+      el.value = v;
+    };
+    fill('besoin', q.get('besoin')); fill('profil', q.get('profil')); fill('message', q.get('msg') || q.get('message'));
+
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       const btn = $('button[type="submit"]', form), msg = $('.tg-msg', form), label = btn.textContent;
