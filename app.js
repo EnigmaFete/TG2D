@@ -589,9 +589,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initTg2dCursor);
-  } else {
-    initTg2dCursor();
+    /* curseur personnalisé désactivé */
   }
 
   /* ==========================================================================

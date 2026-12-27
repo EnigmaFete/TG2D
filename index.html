@@ -2,18 +2,17 @@
 <html lang="fr" dir="ltr" class="no-js">
 <head>
   <meta charset="utf-8" />
+  <meta name="theme-color" content="#ffffff" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
   <meta name="shell-type" content="web_standard" />
 
   <!-- Device & PWA Meta -->
-  <meta name="theme-color" content="#006878" />
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#060A14" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="TG2D BTP" />
   <meta name="application-name" content="TG2D BTP" />
   <meta name="format-detection" content="telephone=no" />
-  <meta name="color-scheme" content="light dark" />
+  <meta name="color-scheme" content="light" />
   <link rel="manifest" href="/site.webmanifest" />
 
   <!-- Favicon / Touch Icons -->
@@ -57,11 +56,6 @@
   <meta name="twitter:description" content="Construction Tous Corps d’État | Résidentiel | Commercial | Industriel | Logistique au Maroc." />
   <meta name="twitter:image" content="https://tg2d.ma/assets/images/hero-construction-workers.jpg" />
   <meta name="twitter:image:alt" content="Équipe et chantiers TG2D Maroc" />
-
-  <!-- DNS Prefetch & Resource Hints -->
-  <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
-  <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
-  <link rel="dns-prefetch" href="https://cdn.tailwindcss.com" />
 
   <!-- Schema.org JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -143,1989 +137,208 @@
   </script>
 
   <!-- Google Fonts & Material Symbols -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+  
+
+  
+  
+<link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
-
-  <style>
-    @layer base {
-      html, body { margin: 0; padding: 0; }
-      body { overscroll-behavior: none; }
-      main > :first-child { margin-top: 0 !important; }
-      main > :last-child { margin-bottom: 0 !important; }
-    }
-    ::-webkit-scrollbar { display: none; }
-  </style>
-
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script id="tailwind-config">
-    tailwind.config = {
-      darkMode: "class",
-      theme: {
-        extend: {
-          colors: {
-            "inverse-primary": "#46d7f4",
-            "surface-container-highest": "#e0e3e5",
-            "primary-container": "#08bcd8",
-            "on-primary": "#ffffff",
-            "on-tertiary-container": "#34424b",
-            "on-secondary-fixed": "#0c1d28",
-            "inverse-surface": "#111827",
-            "error-container": "#ffdad6",
-            "on-surface": "#181c1e",
-            "surface-tint": "#006878",
-            "surface": "#f7fafc",
-            "inverse-on-surface": "#eef1f3",
-            "secondary": "#50606d",
-            "on-primary-container": "#004752",
-            "on-primary-fixed-variant": "#004e5b",
-            "on-secondary-container": "#546572",
-            "outline-variant": "#bbc9cd",
-            "primary-fixed": "#a8edff",
-            "error": "#ba1a1a",
-            "surface-bright": "#f7fafc",
-            "tertiary-container": "#9faeb9",
-            "on-primary-fixed": "#001f25",
-            "surface-container-high": "#e5e9eb",
-            "on-tertiary-fixed": "#0f1d25",
-            "secondary-fixed-dim": "#b7c9d8",
-            "surface-dim": "#d7dadc",
-            "primary": "#006878",
-            "on-error": "#ffffff",
-            "surface-container": "#ebeef0",
-            "on-secondary-fixed-variant": "#384955",
-            "secondary-container": "#d0e2f1",
-            "on-background": "#181c1e",
-            "on-surface-variant": "#3c494c",
-            "surface-container-low": "#f1f4f6",
-            "on-secondary": "#ffffff",
-            "background": "#f7fafc",
-            "on-tertiary": "#ffffff",
-            "tertiary-fixed-dim": "#bac8d4",
-            "on-error-container": "#93000a",
-            "surface-variant": "#e0e3e5",
-            "tertiary-fixed": "#d6e4f0",
-            "on-tertiary-fixed-variant": "#3b4952",
-            "secondary-fixed": "#d3e5f4",
-            "outline": "#6c797d",
-            "primary-fixed-dim": "#46d7f4",
-            "tertiary": "#52606a",
-            "surface-container-lowest": "#ffffff"
-          },
-          borderRadius: {
-            DEFAULT: "0.125rem",
-            lg: "0.25rem",
-            xl: "0.5rem",
-            full: "0.75rem"
-          },
-          spacing: {
-            gutter: "1.5rem",
-            "margin-mobile": "1.25rem",
-            margin: "3rem",
-            "space-xs": "0.25rem",
-            "space-lg": "1.5rem",
-            "space-xl": "2.5rem",
-            "space-md": "1rem",
-            "space-sm": "0.5rem",
-            "gutter-mobile": "1rem"
-          },
-          fontFamily: {
-            "display-xl": ["Manrope", "sans-serif"],
-            "label-md": ["Inter", "sans-serif"],
-            "display-xl-mobile": ["Manrope", "sans-serif"],
-            "body-md": ["Inter", "sans-serif"],
-            "headline-lg": ["Manrope", "sans-serif"],
-            "label-mono": ["Inter", "monospace"],
-            "title-md": ["Inter", "sans-serif"],
-            "headline-sm": ["Manrope", "sans-serif"],
-            "body-lg": ["Inter", "sans-serif"],
-            "body-sm": ["Inter", "sans-serif"],
-            "headline-md": ["Manrope", "sans-serif"]
-          },
-          fontSize: {
-            "display-xl": ["56px", { lineHeight: "64px", letterSpacing: "-0.02em", fontWeight: "700" }],
-            "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.05em", fontWeight: "600" }],
-            "display-xl-mobile": ["36px", { lineHeight: "44px", letterSpacing: "-0.01em", fontWeight: "700" }],
-            "body-md": ["15px", { lineHeight: "24px", fontWeight: "400" }],
-            "headline-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.015em", fontWeight: "700" }],
-            "label-mono": ["11px", { lineHeight: "14px", letterSpacing: "0.08em", fontWeight: "500" }],
-            "title-md": ["16px", { lineHeight: "24px", fontWeight: "600" }],
-            "headline-sm": ["20px", { lineHeight: "28px", fontWeight: "600" }],
-            "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
-            "body-sm": ["13px", { lineHeight: "20px", fontWeight: "400" }],
-            "headline-md": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600" }]
-          }
-        }
-      }
-    };
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/images/web/hero-construction-workers-1600.webp" type="image/webp" media="(min-width: 861px)" />
+  <link rel="stylesheet" href="brand.css?v=20261226c" />
 </head>
-<body class="bg-background font-body-md text-body-md text-on-surface antialiased">
-
-  <!-- 1. HEADER / NAVIGATION -->
-  <header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest/95 backdrop-blur-md border-b border-surface-container-high shadow-[0_1px_8px_rgba(18,35,46,0.06)]">
-    <div class="h-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 flex items-center justify-between gap-4">
-      <div class="flex items-center gap-4 shrink-0">
-        <a class="flex items-center shrink-0" href="index.html" aria-label="TG2D Accueil">
-          <img alt="TG2D Logo" class="h-8 w-auto object-contain" src="assets/images/tg2d-logo.png" decoding="async" />
-        </a>
-        <div class="hidden 2xl:block h-6 w-px bg-surface-container-high"></div>
-        <span class="hidden 2xl:inline-block font-label-mono text-label-mono text-secondary uppercase tracking-widest whitespace-nowrap">Entreprise Générale Tous Corps d'État</span>
-      </div>
-
-      <nav class="hidden lg:flex items-center gap-4 xl:gap-5 2xl:gap-7 h-full shrink-0">
-        <a aria-current="page" class="transition-colors py-2 text-primary font-semibold border-b-2 border-primary-container whitespace-nowrap shrink-0" href="index.html">Accueil</a>
-        <a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors py-2 whitespace-nowrap shrink-0" href="a-propos.html">À propos</a>
-        <a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors py-2 whitespace-nowrap shrink-0" href="expertises.html">Nos expertises</a>
-        <a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors py-2 whitespace-nowrap shrink-0" href="projets.html">Nos réalisations</a>
-        <a class="font-body-md text-body-md text-primary font-semibold hover:text-primary transition-colors py-2 whitespace-nowrap shrink-0 flex items-center gap-1.5 bg-primary-container/10 px-2.5 py-1 rounded" href="#simulateur">
-          <span class="material-symbols-outlined text-[16px] text-amber-500">calculate</span>
-          <span>Simulateur BTP</span>
-        </a>
-        <a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors py-2 whitespace-nowrap shrink-0" href="carrieres.html">Carrières</a>
-        <a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors py-2 whitespace-nowrap shrink-0" href="contact.html">Contact</a>
-      </nav>
-
-      <div class="flex items-center gap-3 shrink-0">
-        <a class="inline-flex items-center justify-center bg-inverse-surface text-inverse-on-surface border border-transparent hover:border-primary-container hover:text-primary-fixed-dim transition-all duration-200 px-4 sm:px-5 py-2 sm:py-2.5 rounded font-label-md text-label-md uppercase tracking-wider shadow-[0_1px_2px_rgba(18,35,46,0.08)] whitespace-nowrap shrink-0" href="contact.html">
-          Demander un devis
-        </a>
-
-        <!-- Mobile Burger Menu Button -->
-        <button id="navBurger" class="lg:hidden p-2 rounded text-on-surface hover:text-primary transition-colors flex items-center justify-center shrink-0" aria-label="Ouvrir le menu">
-          <span class="material-symbols-outlined text-[28px]">menu</span>
-        </button>
+<body class="tg">
+  <a class="tg-skip" href="#contenu">Aller au contenu</a>
+  <header class="tg-head">
+    <div class="tg-wrap tg-head__in">
+      <a class="tg-logo" href="index.html" aria-label="TG2D, accueil"><img src="assets/images/web/tg2d-logo-480.webp" alt="TG2D, Travaux Généraux de Développement Durable" width="480" height="150" /></a>
+      <nav class="tg-nav" aria-label="Navigation principale"><a href="index.html" aria-current="page">Accueil</a><a href="a-propos.html">À propos</a><a href="expertises.html">Expertises</a><a href="projets.html">Réalisations</a><a href="carrieres.html">Carrières</a><a href="contact.html">Contact</a></nav>
+      <div class="tg-head__cta">
+        <a class="tg-tel" href="tel:+212618392328">+212 618-392328</a>
+        <a class="tg-btn tg-btn--cyan" href="contact.html#contactForm">Demander un devis</a>
+        <button class="tg-burger" id="tgOpen" type="button" aria-label="Ouvrir le menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
       </div>
     </div>
   </header>
-
-  <!-- Mobile Drawer -->
-  <div id="mobileDrawer" class="fixed inset-0 z-[60] bg-inverse-surface/60 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300 lg:hidden" aria-hidden="true">
-    <div id="mobileDrawerPanel" class="fixed top-0 right-0 bottom-0 w-[85%] max-w-sm bg-surface-container-lowest shadow-2xl p-6 flex flex-col justify-between translate-x-full transition-transform duration-300 ease-out">
-      <div>
-        <div class="flex items-center justify-between pb-6 border-b border-surface-container-high">
-          <img src="assets/images/tg2d-logo.png" alt="TG2D" class="h-7 w-auto" decoding="async" />
-          <button id="mobClose" class="p-2 rounded text-on-surface-variant hover:text-on-surface" aria-label="Fermer le menu">
-            <span class="material-symbols-outlined text-[26px]">close</span>
-          </button>
-        </div>
-        <nav class="flex flex-col gap-1 pt-6 font-body-md">
-          <a href="index.html" class="px-4 py-3 rounded font-semibold text-primary bg-primary-container/10">Accueil</a>
-          <a href="a-propos.html" class="px-4 py-3 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors">À propos</a>
-          <a href="expertises.html" class="px-4 py-3 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors">Nos expertises</a>
-          <a href="projets.html" class="px-4 py-3 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors">Nos réalisations</a>
-          <a href="#simulateur" class="px-4 py-3 rounded text-primary font-semibold hover:bg-surface-container transition-colors flex items-center gap-2">
-            <span class="material-symbols-outlined text-amber-500 text-[18px]">calculate</span>
-            <span>Simulateur de Devis BTP</span>
-          </a>
-          <a href="carrieres.html" class="px-4 py-3 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors">Carrières</a>
-          <a href="contact.html" class="px-4 py-3 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors">Contact</a>
-        </nav>
-      </div>
-      <div class="pt-6 border-t border-surface-container-high">
-        <a href="contact.html" class="w-full inline-flex items-center justify-center bg-inverse-surface text-inverse-on-surface py-3 rounded font-label-md uppercase tracking-wider">
-          Demander un devis
-        </a>
-      </div>
+  <dialog class="tg-menu" id="tgMenu" aria-label="Menu">
+    <div class="tg-menu__in">
+      <div class="tg-menu__top"><a class="tg-logo" href="index.html" aria-label="TG2D, accueil"><img src="assets/images/web/tg2d-logo-480.webp" alt="TG2D, Travaux Généraux de Développement Durable" width="480" height="150" /></a><button class="tg-burger" id="tgClose" type="button" aria-label="Fermer le menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+      <nav aria-label="Navigation mobile"><a href="index.html" aria-current="page">Accueil</a><a href="a-propos.html">À propos</a><a href="expertises.html">Expertises</a><a href="projets.html">Réalisations</a><a href="carrieres.html">Carrières</a><a href="contact.html">Contact</a></nav>
+      <div class="tg-menu__cta"><a class="tg-btn tg-btn--cyan" href="contact.html#contactForm">Demander un devis</a><a class="tg-btn tg-btn--line" href="tel:+212618392328">Appeler le +212 618-392328</a></div>
     </div>
-  </div>
-
-  <main class="w-full pt-20 bg-background min-h-screen">
-    <div class="flex flex-col w-full">
-
-      <!-- 2. HERO -->
-      <section class="relative w-full overflow-hidden border-b border-surface-container-high bg-inverse-surface min-h-[580px] lg:min-h-[660px] flex items-center">
-        <div class="absolute inset-0 z-0">
-          <img alt="Chantier de construction gros œuvre TG2D au Maroc" class="w-full h-full object-cover" src="assets/images/hero-construction-workers.jpg" decoding="async" loading="eager" fetchpriority="high" />
-          <div class="absolute inset-0 bg-gradient-to-r from-inverse-surface via-inverse-surface/80 to-inverse-surface/40"></div>
-          <div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-inverse-surface/30"></div>
-        </div>
-        <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 py-20 lg:py-28 w-full">
-          <div class="max-w-3xl flex flex-col gap-6">
-            <div class="flex items-center gap-2.5">
-              <span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
-              <span class="font-label-mono text-label-mono text-primary-fixed uppercase tracking-widest font-semibold">
-                Entreprise Générale Tous Corps d’État
-              </span>
-            </div>
-            <h1 class="font-display-xl text-3xl sm:text-4xl lg:text-display-xl text-surface-container-lowest leading-tight font-bold">
-              Construire aujourd’hui.<br />
-              <span class="text-primary-container">Bâtir durablement.</span>
-            </h1>
-            <p class="font-body-lg text-body-lg text-inverse-on-surface/90 max-w-2xl leading-relaxed">
-              De Casablanca à l’ensemble du Royaume, nous concrétisons vos projets d’envergure avec un haut niveau d’exigence technique et environnementale.
-            </p>
-            <div class="flex flex-wrap items-center gap-4 pt-2">
-              <a class="h-12 px-7 inline-flex items-center justify-center bg-primary-container text-on-primary-container font-label-md text-label-md tracking-wider uppercase rounded font-bold transition-all duration-200 hover:bg-primary hover:text-on-primary shadow-md" href="projets.html">
-                Découvrir nos réalisations
-              </a>
-              <a class="h-12 px-7 inline-flex items-center justify-center bg-surface-container-lowest/10 backdrop-blur-sm text-surface-container-lowest font-label-md text-label-md tracking-wider uppercase rounded transition-all duration-200 hover:bg-surface-container-lowest/20 shadow-sm border border-surface-container-lowest/20" href="contact.html">
-                Nous contacter
-              </a>
-            </div>
-            <div class="mt-4 pt-6 border-t border-surface-container-lowest/15 flex flex-wrap gap-6 items-center font-label-mono text-label-mono text-tertiary-fixed-dim">
-              <div class="flex items-center gap-2">
-                <span class="text-primary-container font-semibold">GRID_REF:</span>
-                <span class="text-surface-container-lowest">CAS-MOR-33.5731</span>
-              </div>
-              <div class="flex items-center gap-2">
-                <span class="text-primary-container font-semibold">ACTIVITÉ:</span>
-                <span class="text-surface-container-lowest">T.C.E. MAROC</span>
-              </div>
-              <div class="flex items-center gap-2">
-                <span class="text-primary-container font-semibold">STANDARD:</span>
-                <span class="text-surface-container-lowest">RPS2011 &amp; NM</span>
-              </div>
-              <div class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
-                <span class="text-primary-fixed-dim">SUPERVISION OPÉRATIONNELLE</span>
-              </div>
-            </div>
+  </dialog>
+<main id="contenu">
+    <section class="tg-hero">
+      <div class="tg-wrap tg-hero__in">
+        <div class="tg-hero__txt">
+          <h1 class="tg-h1">Construire aujourd’hui. Bâtir durablement.</h1>
+          <p class="tg-lead">TG2D est l'entreprise générale qui prend en charge votre chantier au Maroc, des fondations à la remise des clés, avec un seul interlocuteur.</p>
+          <div class="tg-actions">
+            <a class="tg-btn tg-btn--ink" href="#devis">Demander un devis <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+            <a class="tg-btn tg-btn--line" href="#simulateur">Estimer mon budget</a>
           </div>
+          <p class="tg-hero__note">Réponse d'un ingénieur sous 48 h ouvrées</p>
         </div>
-      </section>
+        <div class="tg-sky">
+          <img src="assets/images/web/hero-construction-workers-1600.webp" srcset="assets/images/web/hero-construction-workers-800.webp 800w, assets/images/web/hero-construction-workers-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 60vw" alt="Deux ingénieurs devant un immeuble en construction et ses grues, au coucher du soleil" fetchpriority="high" />
+          <svg viewBox="14 8 364 330" preserveAspectRatio="none" aria-hidden="true"><path d="M16 338V119l58-17 56 15M74 102v236M130 338V32l68-21 95 30v297M198 11v327M293 165l81 25v148"/></svg>
+        </div>
+      </div>
+    </section>
 
-      <!-- 3. À PROPOS DE TG2D -->
-      <section class="relative w-full bg-surface border-b border-surface-container-high" id="a-propos">
-        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-20">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-            <div class="lg:col-span-7 flex flex-col gap-6">
-              <div class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 bg-primary-container rounded-sm"></span>
-                <span class="font-label-mono text-label-mono text-primary font-semibold uppercase tracking-wider">À propos de TG2D</span>
-              </div>
-              <h2 class="font-headline-lg text-2xl sm:text-headline-lg text-on-surface font-bold">
-                Un partenaire de confiance pour vos projets de construction au Maroc.
-              </h2>
-              <p class="font-body-lg text-body-lg text-on-surface leading-relaxed">
-                TG2D est une entreprise marocaine spécialisée dans la construction tous corps d’état, accompagnant ses clients dans la réalisation de projets résidentiels, commerciaux, industriels et logistiques. Basée à Casablanca, TG2D s’appuie sur plus de 3 années d’expérience, une équipe bénéficiant de plus de 20 années d’expérience dans le développement immobilier et une organisation capable de mobiliser les compétences nécessaires à la réalisation de projets avec un haut niveau d’exigence dans différentes régions du Maroc. Notre ambition est de devenir un partenaire de référence en plaçant la qualité, la rigueur et la satisfaction client au cœur de notre démarche.
-              </p>
-              <!-- 4 Key facts -->
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-                <div class="p-5 bg-surface-container-lowest rounded shadow-sm border border-surface-container-high">
-                  <span class="font-label-mono text-label-mono text-primary font-semibold uppercase block mb-1">MARQUE</span>
-                  <span class="font-title-md text-title-md text-on-surface block">+3 ans d’expérience</span>
-                  <span class="font-body-sm text-body-sm text-secondary mt-1 block">Sous la marque TG2D</span>
-                </div>
-                <div class="p-5 bg-surface-container-lowest rounded shadow-sm border border-surface-container-high">
-                  <span class="font-label-mono text-label-mono text-primary font-semibold uppercase block mb-1">EXPÉRIENCE ÉQUIPE</span>
-                  <span class="font-title-md text-title-md text-on-surface block">+20 ans d’expertise</span>
-                  <span class="font-body-sm text-body-sm text-secondary mt-1 block">Développement immobilier &amp; équipes</span>
-                </div>
-                <div class="p-5 bg-surface-container-lowest rounded shadow-sm border border-surface-container-high">
-                  <span class="font-label-mono text-label-mono text-primary font-semibold uppercase block mb-1">RAYONNEMENT</span>
-                  <span class="font-title-md text-title-md text-on-surface block">Maroc : De Casablanca</span>
-                  <span class="font-body-sm text-body-sm text-secondary mt-1 block">À l’ensemble du territoire</span>
-                </div>
-                <div class="p-5 bg-surface-container-lowest rounded shadow-sm border border-surface-container-high">
-                  <span class="font-label-mono text-label-mono text-primary font-semibold uppercase block mb-1">VALEURS CLÉS</span>
-                  <span class="font-title-md text-title-md text-on-surface block">Un engagement</span>
-                  <span class="font-body-sm text-body-sm text-secondary mt-1 block">Qualité, rigueur et satisfaction client</span>
-                </div>
-              </div>
-              <div class="pt-2">
-                <a class="inline-flex items-center gap-2 font-label-md text-label-md text-primary font-semibold hover:text-on-primary-fixed-variant transition-colors group" href="a-propos.html">
-                  <span>Notre histoire</span>
-                  <span class="material-symbols-outlined text-[16px] transition-transform duration-200 group-hover:translate-x-1">arrow_forward</span>
-                </a>
-              </div>
-            </div>
+    <section class="tg-facts" aria-label="TG2D en bref">
+      <dl class="tg-wrap">
+        <div><dt>+20 ans</dt><dd>d'expérience de l'équipe dans le développement immobilier</dd></div>
+        <div><dt>+3 ans</dt><dd>de chantiers sous la marque TG2D</dd></div>
+        <div><dt>Tous corps d'état</dt><dd>un interlocuteur unique du terrassement aux finitions</dd></div>
+        <div><dt>Tout le Maroc</dt><dd>depuis notre siège de Casablanca</dd></div>
+      </dl>
+    </section>
 
-            <!-- Right Visual: Authentic Construction Photo -->
-            <div class="lg:col-span-5 flex flex-col gap-4">
-              <div class="relative rounded-2xl overflow-hidden shadow-md border border-surface-container-high aspect-[4/3] lg:aspect-[5/6] bg-surface-container-high group">
-                <img src="assets/images/facade-detail.jpg" alt="Chantier gros œuvre et coulage béton par TG2D Maroc" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" decoding="async" loading="lazy" />
-                <div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-inverse-surface/20 to-transparent"></div>
-                <div class="absolute bottom-5 left-5 right-5 text-surface-container-lowest">
-                  <span class="inline-block px-2.5 py-1 rounded bg-primary-container text-on-primary-container font-label-mono text-label-mono uppercase tracking-wider font-bold mb-2">Chantier BTP Maroc</span>
-                  <p class="font-body-sm text-surface-container-lowest/90 font-medium">Maîtrise structurelle, rigueur d'exécution et sécurité sur chaque lot opérationnel.</p>
-                </div>
-              </div>
-            </div>
+    <section class="tg-sec" id="realisations">
+      <div class="tg-wrap">
+        <div class="tg-sec__head tg-sec__head--row">
+          <h2 class="tg-h2">Des projets qui témoignent de notre savoir-faire</h2>
+          <a class="tg-more" href="projets.html">Toutes les réalisations</a>
+        </div>
+        <div class="tg-works">
+          <a class="tg-work" href="projet-residence-villas-standing-casablanca.html"><img src="assets/images/web/residence-villas-maroc-1600.webp" srcset="assets/images/web/residence-villas-maroc-800.webp 800w, assets/images/web/residence-villas-maroc-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 60vw" alt="Villas de standing avec piscine et jardin" loading="lazy" /><div class="tg-work__t"><h3 class="tg-h3">Villas de standing, Casablanca et régions</h3><p>Construction tous corps d'état, avec une attention particulière à la structure et au niveau de finition.</p><span class="tg-more">Voir le projet</span></div></a>
+          <a class="tg-work" href="projet-showroom-bricoma-dar-bouazza.html"><img src="assets/images/web/showroom-bricoma-darbouazza-1600.webp" srcset="assets/images/web/showroom-bricoma-darbouazza-800.webp 800w, assets/images/web/showroom-bricoma-darbouazza-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 60vw" alt="Façade rouge du showroom Bricoma" loading="lazy" /><div class="tg-work__t"><h3 class="tg-h3">Showroom Bricoma, Dar Bouazza</h3><p>Travaux tous corps d'état d'un complexe commercial.</p></div></a>
+          <a class="tg-work" href="projet-centre-logistique-bouskoura.html"><img src="assets/images/web/centre-logistique-bouskoura-1600.webp" srcset="assets/images/web/centre-logistique-bouskoura-800.webp 800w, assets/images/web/centre-logistique-bouskoura-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 60vw" alt="Vue aérienne du centre logistique et de ses quais" loading="lazy" /><div class="tg-work__t"><h3 class="tg-h3">Centre logistique, Bouskoura</h3><p>Coordination des corps d'état d'une plateforme professionnelle.</p></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="tg-sec tg-sec--mist" id="expertises">
+      <div class="tg-wrap">
+        <div class="tg-sec__head"><h2 class="tg-h2">Tous les métiers du chantier, une seule entreprise</h2><p class="tg-lead tg-soft">Nous coordonnons l'ensemble des intervenants, de la préparation du terrain à la remise des clés.</p></div>
+        <ul class="tg-list">
+          <li><a href="service-construction-tous-corps-detat.html"><h3 class="tg-h3">Construction tous corps d'état</h3><p>La chaîne constructive complète, avec un interlocuteur unique.</p><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="service-gros-oeuvre-structure.html"><h3 class="tg-h3">Gros œuvre et structure</h3><p>Fondations, béton armé et charpentes, selon les règles parasismiques RPS 2011.</p><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="service-second-oeuvre-finitions.html"><h3 class="tg-h3">Second œuvre et finitions</h3><p>Cloisons, revêtements, menuiseries et fluides.</p><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="service-projets-commerciaux-retail.html"><h3 class="tg-h3">Commerces et showrooms</h3><p>Espaces de vente livrés pour une date d'ouverture.</p><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="service-projets-industriels-logistiques.html"><h3 class="tg-h3">Industrie et logistique</h3><p>Entrepôts, plateformes et dallages à haute résistance.</p><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="service-renovation-rehabilitation.html"><h3 class="tg-h3">Rénovation et réhabilitation</h3><p>Restructuration et renforcement, en site libre ou occupé.</p><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="tg-sec" id="avant-apres">
+      <div class="tg-wrap">
+        <div class="tg-sec__head"><h2 class="tg-h2">La même exigence, du ferraillage aux finitions</h2><p class="tg-lead tg-soft">Faites glisser le curseur pour passer du gros œuvre au bâtiment livré.</p></div>
+        <div class="tg-ba">
+          <img src="assets/images/web/residence-villas-maroc-1600.webp" srcset="assets/images/web/residence-villas-maroc-800.webp 800w, assets/images/web/residence-villas-maroc-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 60vw" alt="Villa livrée avec ses finitions extérieures" loading="lazy" />
+          <img class="top" src="assets/images/web/chantier-ferraillage-dalle-1600.webp" srcset="assets/images/web/chantier-ferraillage-dalle-800.webp 800w, assets/images/web/chantier-ferraillage-dalle-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 1240px" alt="Équipe posant le ferraillage d'une dalle" loading="lazy" />
+          <b class="l">Gros œuvre</b><b class="r">Finitions</b>
+          <input type="range" min="4" max="96" value="50" aria-label="Comparer gros œuvre et finitions" />
+          <div class="tg-ba__bar"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M8 6l-5 6 5 6M16 6l5 6-5 6"/></svg></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tg-sec tg-sec--mist" id="simulateur">
+      <div class="tg-wrap">
+        <div class="tg-sec__head"><h2 class="tg-h2">Quel budget pour votre projet ?</h2><p class="tg-lead tg-soft">Quatre réponses suffisent pour obtenir une fourchette et un délai indicatifs.</p></div>
+        <div class="tg-sim">
+          <div class="tg-sim__form">
+            <fieldset><legend>Type de projet</legend><div class="tg-opts">
+              <button class="tg-opt" type="button" data-type="villa" aria-pressed="true">Villa haut standing</button><button class="tg-opt" type="button" data-type="immeuble" aria-pressed="false">Immeuble résidentiel ou tertiaire</button><button class="tg-opt" type="button" data-type="industriel" aria-pressed="false">Entrepôt et logistique</button><button class="tg-opt" type="button" data-type="commercial" aria-pressed="false">Showroom et commerce</button><button class="tg-opt" type="button" data-type="renovation" aria-pressed="false">Rénovation lourde</button></div></fieldset>
+            <div><label class="tg-lab" for="simSurface">Surface couverte</label><div class="tg-surf"><input type="range" id="simRange" min="100" max="10000" step="50" value="650" aria-label="Surface en mètres carrés" /><span><input class="tg-in" type="number" id="simSurface" min="80" max="25000" step="10" value="650" inputmode="numeric" /> m²</span></div></div>
+            <fieldset><legend>Travaux à réaliser</legend><div class="tg-opts tg-opts--3"><button class="tg-opt" type="button" data-scope="tce" aria-pressed="true">Tous corps d'état</button><button class="tg-opt" type="button" data-scope="go" aria-pressed="false">Gros œuvre seul</button><button class="tg-opt" type="button" data-scope="so" aria-pressed="false">Second œuvre</button></div></fieldset>
+            <div><label class="tg-lab" for="simRegion">Lieu du chantier</label><select class="tg-in" id="simRegion"><option value="casa">Grand Casablanca</option><option value="rabat">Rabat, Salé, Kénitra</option><option value="tanger">Tanger et le Nord</option><option value="marrakech">Marrakech et le Sud</option><option value="autre">Autre région du Maroc</option></select></div>
+          </div>
+          <div class="tg-sim__out on-ink" aria-live="polite">
+            <p>Votre budget indicatif</p>
+            <p class="tg-sim__price" id="simPrice">2 990 000 à 4 420 000 MAD</p>
+            <div class="tg-sim__row"><span>Délai des travaux</span><strong id="simDelay">7 à 10 mois</strong></div>
+            <small>Montant hors taxes, matériaux et main-d'œuvre inclus. Cette estimation ne remplace pas un devis établi sur plans.</small>
+            <a class="tg-btn tg-btn--cyan" id="simSend" href="contact.html#contactForm">Obtenir mon devis précis <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+            <a class="tg-btn tg-btn--line" id="simWa" href="https://wa.me/212618392328" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- 4. NOS EXPERTISES -->
-      <section class="relative w-full bg-surface-container-lowest border-b border-surface-container-high" id="expertises">
-        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-20">
-          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
-            <div class="flex flex-col gap-3 max-w-2xl">
-              <div class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 bg-primary-container rounded-sm"></span>
-                <span class="font-label-mono text-label-mono text-primary font-semibold uppercase tracking-wider">Nos expertises</span>
-              </div>
-              <h2 class="font-headline-lg text-2xl sm:text-headline-lg text-on-surface font-bold">
-                Une approche globale de la construction
-              </h2>
-              <p class="font-body-md text-body-md text-on-surface-variant">
-                TG2D propose une approche tous corps d’état, permettant à nos clients de bénéficier d’une coordination globale des différents intervenants du chantier. De la préparation du chantier à la remise des clés, nous assurons la gestion fluide, maîtrisée et rigoureuse de votre projet.
-              </p>
-            </div>
-            <div>
-              <a class="inline-flex items-center gap-2 font-label-md text-label-md text-primary font-semibold hover:text-on-primary-fixed-variant transition-colors" href="expertises.html">
-                <span>Découvrir toutes nos expertises</span>
-                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
-              </a>
-            </div>
-          </div>
+    <section class="tg-sec" id="approche">
+      <div class="tg-wrap">
+        <div class="tg-sec__head"><h2 class="tg-h2">De votre idée à la remise des clés</h2></div>
+        <ol class="tg-steps">
+          <li><h3 class="tg-h3">Écoute</h3><p>Nous cernons votre projet, vos objectifs et vos contraintes.</p></li>
+          <li><h3 class="tg-h3">Préparation</h3><p>Nous définissons les besoins techniques, les moyens et le planning.</p></li>
+          <li><h3 class="tg-h3">Coordination</h3><p>Nous mobilisons les corps de métier et les bureaux d'études.</p></li>
+          <li><h3 class="tg-h3">Réalisation</h3><p>Nous suivons les travaux et contrôlons leur qualité.</p></li>
+          <li><h3 class="tg-h3">Livraison</h3><p>Nous vous accompagnons jusqu'à la réception officielle.</p></li>
+        </ol>
+      </div>
+    </section>
 
-          <!-- 6 Service Cards -->
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <!-- Card 1 -->
-            <a href="service-construction-tous-corps-detat.html" class="group p-7 bg-surface rounded shadow-sm hover:shadow-md transition-all duration-200 border border-surface-container-high flex flex-col justify-between">
-              <div>
-                <div class="flex items-center justify-between mb-5">
-                  <span class="font-label-mono text-label-mono text-secondary">EXP 01 // TCE</span>
-                  <div class="w-10 h-10 rounded bg-surface-container-lowest flex items-center justify-center text-primary group-hover:text-primary-container transition-colors shadow-xs">
-                    <span class="material-symbols-outlined text-[22px]">domain</span>
-                  </div>
-                </div>
-                <h3 class="font-headline-sm text-headline-sm text-on-surface mb-3 font-semibold">Construction tous corps d’état</h3>
-                <p class="font-body-md text-body-md text-on-surface-variant">Prise en charge intégrale de la chaîne constructive avec un interlocuteur unique pour coordonner tous les intervenants.</p>
-              </div>
-              <div class="pt-6 mt-6 border-t border-surface-container-high flex items-center justify-between text-secondary">
-                <span class="font-label-mono text-label-mono uppercase">COORDINATION GLOBALE</span>
-                <span class="material-symbols-outlined text-[16px] text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
-              </div>
-            </a>
-
-            <!-- Card 2 -->
-            <a href="service-gros-oeuvre-structure.html" class="group p-7 bg-surface rounded shadow-sm hover:shadow-md transition-all duration-200 border border-surface-container-high flex flex-col justify-between">
-              <div>
-                <div class="flex items-center justify-between mb-5">
-                  <span class="font-label-mono text-label-mono text-secondary">EXP 02 // STRUCT</span>
-                  <div class="w-10 h-10 rounded bg-surface-container-lowest flex items-center justify-center text-primary group-hover:text-primary-container transition-colors shadow-xs">
-                    <span class="material-symbols-outlined text-[22px]">foundation</span>
-                  </div>
-                </div>
-                <h3 class="font-headline-sm text-headline-sm text-on-surface mb-3 font-semibold">Gros œuvre &amp; structure</h3>
-                <p class="font-body-md text-body-md text-on-surface-variant">Infrastructures et superstructures en béton armé, fondations spéciales et charpentes aux normes techniques rigoureuses.</p>
-              </div>
-              <div class="pt-6 mt-6 border-t border-surface-container-high flex items-center justify-between text-secondary">
-                <span class="font-label-mono text-label-mono uppercase">NORMES RPS2011</span>
-                <span class="material-symbols-outlined text-[16px] text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
-              </div>
-            </a>
-
-            <!-- Card 3 -->
-            <a href="service-second-oeuvre-finitions.html" class="group p-7 bg-surface rounded shadow-sm hover:shadow-md transition-all duration-200 border border-surface-container-high flex flex-col justify-between">
-              <div>
-                <div class="flex items-center justify-between mb-5">
-                  <span class="font-label-mono text-label-mono text-secondary">EXP 03 // FIN</span>
-                  <div class="w-10 h-10 rounded bg-surface-container-lowest flex items-center justify-center text-primary group-hover:text-primary-container transition-colors shadow-xs">
-                    <span class="material-symbols-outlined text-[22px]">format_paint</span>
-                  </div>
-                </div>
-                <h3 class="font-headline-sm text-headline-sm text-on-surface mb-3 font-semibold">Second œuvre &amp; finitions</h3>
-                <p class="font-body-md text-body-md text-on-surface-variant">Cloisonnement, revêtements, menuiseries et fluides réalisés avec une haute exigence esthétique et qualitative.</p>
-              </div>
-              <div class="pt-6 mt-6 border-t border-surface-container-high flex items-center justify-between text-secondary">
-                <span class="font-label-mono text-label-mono uppercase">FINITIONS DE STANDING</span>
-                <span class="material-symbols-outlined text-[16px] text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
-              </div>
-            </a>
-
-            <!-- Card 4 -->
-            <a href="service-projets-commerciaux-retail.html" class="group p-7 bg-surface rounded shadow-sm hover:shadow-md transition-all duration-200 border border-surface-container-high flex flex-col justify-between">
-              <div>
-                <div class="flex items-center justify-between mb-5">
-                  <span class="font-label-mono text-label-mono text-secondary">EXP 04 // RET</span>
-                  <div class="w-10 h-10 rounded bg-surface-container-lowest flex items-center justify-center text-primary group-hover:text-primary-container transition-colors shadow-xs">
-                    <span class="material-symbols-outlined text-[22px]">storefront</span>
-                  </div>
-                </div>
-                <h3 class="font-headline-sm text-headline-sm text-on-surface mb-3 font-semibold">Bâtiments commerciaux &amp; retail</h3>
-                <p class="font-body-md text-body-md text-on-surface-variant">Conception et agencement d’espaces de vente, showrooms et commerces respectant des plannings d'ouverture stricts.</p>
-              </div>
-              <div class="pt-6 mt-6 border-t border-surface-container-high flex items-center justify-between text-secondary">
-                <span class="font-label-mono text-label-mono uppercase">SHOWROOMS &amp; BOUTIQUES</span>
-                <span class="material-symbols-outlined text-[16px] text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
-              </div>
-            </a>
-
-            <!-- Card 5 -->
-            <a href="service-projets-industriels-logistiques.html" class="group p-7 bg-surface rounded shadow-sm hover:shadow-md transition-all duration-200 border border-surface-container-high flex flex-col justify-between">
-              <div>
-                <div class="flex items-center justify-between mb-5">
-                  <span class="font-label-mono text-label-mono text-secondary">EXP 05 // IND</span>
-                  <div class="w-10 h-10 rounded bg-surface-container-lowest flex items-center justify-center text-primary group-hover:text-primary-container transition-colors shadow-xs">
-                    <span class="material-symbols-outlined text-[22px]">warehouse</span>
-                  </div>
-                </div>
-                <h3 class="font-headline-sm text-headline-sm text-on-surface mb-3 font-semibold">Projets industriels &amp; logistiques</h3>
-                <p class="font-body-md text-body-md text-on-surface-variant">Entrepôts, dallages industriels haute résistance, zones de stockage et plateformes répondant aux flux lourds.</p>
-              </div>
-              <div class="pt-6 mt-6 border-t border-surface-container-high flex items-center justify-between text-secondary">
-                <span class="font-label-mono text-label-mono uppercase">SOLS &amp; HANGARS FORTS</span>
-                <span class="material-symbols-outlined text-[16px] text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
-              </div>
-            </a>
-
-            <!-- Card 6 -->
-            <a href="service-renovation-rehabilitation.html" class="group p-7 bg-surface rounded shadow-sm hover:shadow-md transition-all duration-200 border border-surface-container-high flex flex-col justify-between">
-              <div>
-                <div class="flex items-center justify-between mb-5">
-                  <span class="font-label-mono text-label-mono text-secondary">EXP 06 // RENOV</span>
-                  <div class="w-10 h-10 rounded bg-surface-container-lowest flex items-center justify-center text-primary group-hover:text-primary-container transition-colors shadow-xs">
-                    <span class="material-symbols-outlined text-[22px]">construction</span>
-                  </div>
-                </div>
-                <h3 class="font-headline-sm text-headline-sm text-on-surface mb-3 font-semibold">Rénovation &amp; réhabilitation</h3>
-                <p class="font-body-md text-body-md text-on-surface-variant">Restructuration lourde, renforcement structurel et valorisation énergétique de bâtiments existants en site occupé ou libre.</p>
-              </div>
-              <div class="pt-6 mt-6 border-t border-surface-container-high flex items-center justify-between text-secondary">
-                <span class="font-label-mono text-label-mono uppercase">RÉAMÉNAGEMENT COMPLET</span>
-                <span class="material-symbols-outlined text-[16px] text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
-              </div>
-            </a>
-          </div>
+    <section class="tg-sec tg-sec--mist" id="a-propos">
+      <div class="tg-wrap tg-why">
+        <img src="assets/images/web/tg2d-team-safety-vests-1600.webp?v=2" srcset="assets/images/web/tg2d-team-safety-vests-800.webp?v=2 800w, assets/images/web/tg2d-team-safety-vests-1600.webp?v=2 1600w" sizes="(max-width: 860px) 100vw, 60vw" alt="Ingénieurs en gilet TG2D examinant un plan sur le chantier" loading="lazy" />
+        <div class="tg-why__txt">
+          <h2 class="tg-h2">Ce que vous pouvez attendre de nous</h2>
+          <dl>
+            <div><dt>Qualité</dt><dd>Des matériaux choisis avec soin et une exécution précise.</dd></div>
+            <div><dt>Respect des délais</dt><dd>Un calendrier défini avec vous et suivi à chaque phase.</dd></div>
+            <div><dt>Transparence</dt><dd>Une communication claire sur l'avancement du chantier.</dd></div>
+            <div><dt>Sécurité</dt><dd>La protection des équipes et des installations, chaque jour.</dd></div>
+          </dl>
+          <a class="tg-more" href="a-propos.html">Découvrir TG2D</a>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- 5. NOS RÉALISATIONS -->
-      <section class="relative w-full bg-surface border-b border-surface-container-high" id="realisations">
-        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-20">
-          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
-            <div class="flex flex-col gap-3 max-w-2xl">
-              <div class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 bg-primary-container rounded-sm"></span>
-                <span class="font-label-mono text-label-mono text-primary font-semibold uppercase tracking-wider">Nos réalisations</span>
-              </div>
-              <h2 class="font-headline-lg text-2xl sm:text-headline-lg text-on-surface font-bold">
-                Des projets qui témoignent de notre savoir-faire
-              </h2>
-              <p class="font-body-md text-body-md text-on-surface-variant">
-                Chaque chantier représente une nouvelle exigence et une nouvelle responsabilité. TG2D met son expertise au service de projets aux usages variés dans le Grand Casablanca et tout le Maroc.
-              </p>
-            </div>
-            <div>
-              <a class="inline-flex items-center gap-2 font-label-md text-label-md text-on-surface uppercase tracking-wider hover:text-primary transition-colors" href="projets.html">
-                <span>Voir l'ensemble des réalisations</span>
-                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
-              </a>
-            </div>
-          </div>
+    <section class="tg-sec" id="chantiers-maroc">
+      <div class="tg-wrap">
+        <div class="tg-sec__head"><h2 class="tg-h2">Où se trouve votre chantier ?</h2></div>
+        <ul class="tg-cities">
+          <li><a href="btp-casablanca-grand-casablanca.html"><div><h3 class="tg-h3">Grand Casablanca</h3><p>Casablanca, Bouskoura, Dar Bouazza, Mohammedia</p></div><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="btp-rabat-sale-kenitra.html"><div><h3 class="tg-h3">Rabat et région</h3><p>Rabat, Salé, Kénitra</p></div><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="btp-tanger-tanger-med.html"><div><h3 class="tg-h3">Tanger et le Nord</h3><p>Tanger, Tanger Med</p></div><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="btp-marrakech-sud.html"><div><h3 class="tg-h3">Marrakech et le Sud</h3><p>Marrakech et ses environs</p></div><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+        </ul>
+      </div>
+    </section>
 
-          <!-- 3 Specific Realisation Cards -->
-          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            <!-- Project 1: Showroom BRICOMA -->
-            <div class="group bg-surface-container-lowest rounded overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col border border-surface-container-high">
-              <div class="relative h-60 w-full overflow-hidden bg-surface-container-high">
-                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" style="object-position: center 36%;" alt="Showroom BRICOMA Dar Bouazza construction travaux tous corps d'état façade moderne" src="assets/images/showroom-bricoma-darbouazza.jpg" decoding="async" loading="lazy" />
-                <div class="absolute top-4 left-4 bg-surface-container-lowest/95 backdrop-blur-sm px-3 py-1 rounded font-label-mono text-label-mono text-on-surface shadow-sm">
-                  DAR BOUAZZA · MAROC
-                </div>
-                <div class="absolute top-4 right-4 bg-primary text-on-primary px-2.5 py-0.5 rounded font-label-mono text-label-mono uppercase tracking-wider">
-                  Commercial
-                </div>
-              </div>
-              <div class="p-6 flex flex-col flex-1 justify-between">
-                <div>
-                  <h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">Showroom BRICOMA</h3>
-                  <p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
-                    Participation à la construction et la réalisation des travaux tous corps d’état du showroom commercial BRICOMA à Dar Bouazza. Coordination globale et finitions soignées.
-                  </p>
-                </div>
-                <div class="pt-4 border-t border-surface-container-high flex items-center justify-between">
-                  <span class="font-label-mono text-label-mono text-secondary">RÉF // BRI-DAR-01</span>
-                  <a class="inline-flex items-center gap-1 font-label-md text-label-md text-primary font-semibold hover:underline" href="projet-showroom-bricoma-dar-bouazza.html">
-                    <span>Voir le projet</span>
-                    <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <!-- Project 2: Centre Logistique -->
-            <div class="group bg-surface-container-lowest rounded overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col border border-surface-container-high">
-              <div class="relative h-60 w-full overflow-hidden bg-surface-container-high">
-                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" alt="Centre logistique Bouskoura plateforme industrielle dalle haute résistance génie civil" src="assets/images/centre-logistique-bouskoura.jpg" decoding="async" loading="lazy" />
-                <div class="absolute top-4 left-4 bg-surface-container-lowest/95 backdrop-blur-sm px-3 py-1 rounded font-label-mono text-label-mono text-on-surface shadow-sm">
-                  BOUSKOURA · MAROC
-                </div>
-                <div class="absolute top-4 right-4 bg-secondary text-on-secondary px-2.5 py-0.5 rounded font-label-mono text-label-mono uppercase tracking-wider">
-                  Logistique &amp; Industriel
-                </div>
-              </div>
-              <div class="p-6 flex flex-col flex-1 justify-between">
-                <div>
-                  <h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">Centre Logistique</h3>
-                  <p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
-                    Réalisation des travaux liés à la construction d’un centre logistique majeur. Coordination rigoureuse des corps d’état pour les exigences professionnelles et d’exploitation.
-                  </p>
-                </div>
-                <div class="pt-4 border-t border-surface-container-high flex items-center justify-between">
-                  <span class="font-label-mono text-label-mono text-secondary">RÉF // LOG-BOU-02</span>
-                  <a class="inline-flex items-center gap-1 font-label-md text-label-md text-primary font-semibold hover:underline" href="projet-centre-logistique-bouskoura.html">
-                    <span>Voir le projet</span>
-                    <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <!-- Project 3: Projets Résidentiels -->
-            <div class="group bg-surface-container-lowest rounded overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col border border-surface-container-high">
-              <div class="relative h-60 w-full overflow-hidden bg-surface-container-high">
-                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" alt="Projets résidentiels villas standing Casablanca et régions finitions architecturales de luxe" src="assets/images/residence-villas-maroc.jpg" decoding="async" loading="lazy" />
-                <div class="absolute top-4 left-4 bg-surface-container-lowest/95 backdrop-blur-sm px-3 py-1 rounded font-label-mono text-label-mono text-on-surface shadow-sm">
-                  CASABLANCA &amp; RÉGIONS
-                </div>
-                <div class="absolute top-4 right-4 bg-inverse-surface text-inverse-on-surface px-2.5 py-0.5 rounded font-label-mono text-label-mono uppercase tracking-wider">
-                  Résidentiel
-                </div>
-              </div>
-              <div class="p-6 flex flex-col flex-1 justify-between">
-                <div>
-                  <h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">Projets Résidentiels</h3>
-                  <p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
-                    Construction et travaux tous corps d’état pour projets résidentiels et villas standing, avec une attention rigoureuse à la qualité de structure et au niveau de finitions.
-                  </p>
-                </div>
-                <div class="pt-4 border-t border-surface-container-high flex items-center justify-between">
-                  <span class="font-label-mono text-label-mono text-secondary">RÉF // RES-CAS-03</span>
-                  <a class="inline-flex items-center gap-1 font-label-md text-label-md text-primary font-semibold hover:underline" href="projet-residence-villas-standing-casablanca.html">
-                    <span>Voir le projet</span>
-                    <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
+    <section class="tg-cta tg-cta--form" id="devis">
+      <svg class="tg-cta__sky" viewBox="10 5 368 302" aria-hidden="true"><path d="M16 238V120l56-18 56 16M72 102v166M129 293V32l67-21 95 30v237M196 11v291M291 165l81 25v50"/><path d="M89 124v10M89 151v6M89 171v16M89 214v8M105 175v12M105 205v6M105 219v14M105 250v10M119 142v10M119 174v6M119 206v6M212 38v8M212 65v8M212 84v14M212 101v22M212 152v20M212 188v8M228 42v8M228 62v8M228 96v14M228 118v10M228 140v14M243 60v10M243 96v8M243 106v32M243 156v14M259 52v10M259 74v10M259 88v18M259 122v18M259 150v6M259 175v16M275 76v10M275 100v8M275 122v16M308 192v8M308 222v6M308 248v10M324 199v8M324 227v6M339 204v8M354 208v8"/></svg>
+      <div class="tg-wrap tg-cta__in">
+        <div class="tg-cta__txt">
+          <h2 class="tg-h2">Vous avez un projet ? Construisons‑le ensemble.</h2>
+          <p class="tg-lead">Particulier, entreprise, promoteur ou investisseur : dites-nous l'essentiel, un ingénieur vous répond sous 48 h ouvrées.</p>
+          <div class="tg-direct"><a href="tel:+212618392328">+212 618-392328</a><a href="https://wa.me/212618392328" target="_blank" rel="noopener">Écrire sur WhatsApp</a><a href="mailto:contact@tg2d.ma">contact@tg2d.ma</a></div>
         </div>
-      </section>
-
-      <!-- 5b. COMPARATEUR AVANT / APRÈS : DE LA STRUCTURE AU CLÉ EN MAIN -->
-      <section class="relative w-full bg-surface border-b border-surface-container-high overflow-hidden" id="avant-apres">
-        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-20">
-          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-            <div class="flex flex-col gap-3 max-w-2xl">
-              <div class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 bg-primary-container rounded-sm"></span>
-                <span class="font-label-mono text-label-mono text-primary font-semibold uppercase tracking-wider">Maîtrise d'Exécution</span>
-              </div>
-              <h2 class="font-headline-lg text-2xl sm:text-headline-lg text-on-surface font-bold">
-                De la structure brute à la livraison clé en main
-              </h2>
-              <p class="font-body-md text-body-md text-on-surface-variant">
-                Faites glisser le curseur pour observer la rigueur d'exécution TG2D : du ferraillage parasismique normé jusqu'aux finitions architecturales de haut standing.
-              </p>
-            </div>
-            <div class="flex items-center gap-2 font-label-mono text-label-mono text-secondary bg-surface-container px-3 py-1.5 rounded self-start md:self-end">
-              <span class="material-symbols-outlined text-[18px] text-primary">drag_indicator</span>
-              <span>Glisser le curseur interactif</span>
-            </div>
+        <form class="tg-form" id="devisForm">
+          <input class="tg-trap" type="text" name="company_website_trap" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <input type="hidden" name="profil" value="autre" />
+          <div class="tg-field"><label for="d-nom">Nom ou société</label><input class="tg-in" id="d-nom" name="nom" autocomplete="name" required /></div>
+          <div class="tg-form__2">
+            <div class="tg-field"><label for="d-tel">Téléphone</label><input class="tg-in" id="d-tel" name="telephone" type="tel" autocomplete="tel" required /></div>
+            <div class="tg-field"><label for="d-mail">E-mail</label><input class="tg-in" id="d-mail" name="email" type="email" autocomplete="email" required /></div>
           </div>
-
-          <!-- Interactive Before / After Slider -->
-          <div class="relative w-full h-[360px] sm:h-[460px] lg:h-[520px] rounded-xl overflow-hidden border border-surface-container-high shadow-lg select-none" id="baSliderContainer">
-            <!-- Background Image (AFTER) -->
-            <img src="assets/images/residence-villas-maroc.jpg" alt="Après : Finitions architecturales et livraison clés en main TG2D" class="absolute inset-0 w-full h-full object-cover pointer-events-none" />
-            <div class="absolute top-4 right-4 bg-inverse-surface/90 text-surface-container-lowest backdrop-blur-md px-3.5 py-1.5 rounded font-label-mono text-label-mono uppercase tracking-wider shadow-md pointer-events-none flex items-center gap-2 z-10">
-              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-              <span>Après : Clé en Main</span>
-            </div>
-
-            <!-- Foreground Image (BEFORE) clipped -->
-            <div class="absolute inset-y-0 left-0 overflow-hidden pointer-events-none z-20" id="baBeforeWrapper" style="width: 50%;">
-              <img src="assets/images/chantier-ferraillage-dalle.jpg" alt="Avant : Ferraillage et gros œuvre béton armé TG2D" class="absolute inset-0 w-full h-full object-cover pointer-events-none max-w-none" id="baBeforeImg" />
-              <div class="absolute top-4 left-4 bg-inverse-surface/90 text-surface-container-lowest backdrop-blur-md px-3.5 py-1.5 rounded font-label-mono text-label-mono uppercase tracking-wider shadow-md pointer-events-none flex items-center gap-2">
-                <span class="w-2 h-2 rounded-full bg-amber-400"></span>
-                <span>Avant : Ferraillage &amp; Béton</span>
-              </div>
-            </div>
-
-            <!-- Divider Line & Handle -->
-            <div class="absolute inset-y-0 cursor-ew-resize flex items-center justify-center pointer-events-none z-30" id="baHandle" style="left: 50%; transform: translateX(-50%);">
-              <div class="w-1 h-full bg-surface-container-lowest shadow-[0_0_12px_rgba(0,0,0,0.6)]"></div>
-              <div class="absolute w-11 h-11 rounded-full bg-inverse-surface text-surface-container-lowest border-2 border-surface-container-lowest shadow-2xl flex items-center justify-center pointer-events-auto cursor-grab active:cursor-grabbing hover:scale-110 transition-transform">
-                <span class="material-symbols-outlined text-lg">sync_alt</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 5c. SIMULATEUR DE DEVIS BTP & AVANT-MÉTRÉ EN LIGNE -->
-      <section class="relative w-full bg-surface-container-lowest border-b border-surface-container-high" id="simulateur">
-        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-20">
-          <div class="flex flex-col gap-3 max-w-3xl mb-12">
-            <div class="flex items-center gap-2">
-              <span class="w-1.5 h-1.5 bg-primary-container rounded-sm"></span>
-              <span class="font-label-mono text-label-mono text-primary font-semibold uppercase tracking-wider">Outil d'Ingénierie &amp; Études de Prix</span>
-            </div>
-            <h2 class="font-headline-lg text-2xl sm:text-headline-lg text-on-surface font-bold">
-              Simulateur de Devis BTP &amp; Avant-Métré Prévisionnel
-            </h2>
-            <p class="font-body-md text-body-md text-on-surface-variant">
-              Configurez les paramètres de votre futur ouvrage pour générer en temps réel une fourchette budgétaire indicative et estimer le calendrier de réalisation au Maroc.
-            </p>
-          </div>
-
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-            <!-- Form Parameters Panel (7 cols) -->
-            <div class="lg:col-span-7 bg-surface p-6 sm:p-8 rounded-xl border border-surface-container-high shadow-sm space-y-8">
-              
-              <!-- Criterion 1: Project Type -->
-              <div class="space-y-3">
-                <label class="block font-headline-sm text-sm sm:text-base font-bold text-on-surface">
-                  1. Typologie de l'ouvrage
-                </label>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="simTypeGroup">
-                  <button type="button" data-type="villa" class="sim-type-btn p-3.5 rounded-lg border text-left transition-all duration-200 border-primary bg-primary-container/10 text-on-surface flex items-start gap-3">
-                    <span class="material-symbols-outlined text-primary text-xl mt-0.5">villa</span>
-                    <div>
-                      <div class="font-semibold text-xs sm:text-sm">Villa Haut Standing</div>
-                      <div class="font-body-sm text-[11px] text-on-surface-variant">Résidences de prestige &amp; finitions luxe</div>
-                    </div>
-                  </button>
-                  <button type="button" data-type="immeuble" class="sim-type-btn p-3.5 rounded-lg border text-left transition-all duration-200 border-surface-container-high hover:border-primary/50 text-on-surface flex items-start gap-3">
-                    <span class="material-symbols-outlined text-secondary text-xl mt-0.5">apartment</span>
-                    <div>
-                      <div class="font-semibold text-xs sm:text-sm">Immeuble &amp; Résidentiel R+</div>
-                      <div class="font-body-sm text-[11px] text-on-surface-variant">Bâtiments collectifs &amp; tertiaires</div>
-                    </div>
-                  </button>
-                  <button type="button" data-type="industriel" class="sim-type-btn p-3.5 rounded-lg border text-left transition-all duration-200 border-surface-container-high hover:border-primary/50 text-on-surface flex items-start gap-3">
-                    <span class="material-symbols-outlined text-secondary text-xl mt-0.5">warehouse</span>
-                    <div>
-                      <div class="font-semibold text-xs sm:text-sm">Entrepôt &amp; Pôle Logistique</div>
-                      <div class="font-body-sm text-[11px] text-on-surface-variant">Dalles industrielles, hangars, charpentes</div>
-                    </div>
-                  </button>
-                  <button type="button" data-type="commercial" class="sim-type-btn p-3.5 rounded-lg border text-left transition-all duration-200 border-surface-container-high hover:border-primary/50 text-on-surface flex items-start gap-3">
-                    <span class="material-symbols-outlined text-secondary text-xl mt-0.5">storefront</span>
-                    <div>
-                      <div class="font-semibold text-xs sm:text-sm">Showroom &amp; Retail Commercial</div>
-                      <div class="font-body-sm text-[11px] text-on-surface-variant">Locaux ERP, commerces, franchises</div>
-                    </div>
-                  </button>
-                  <button type="button" data-type="renovation" class="sim-type-btn sm:col-span-2 p-3.5 rounded-lg border text-left transition-all duration-200 border-surface-container-high hover:border-primary/50 text-on-surface flex items-start gap-3">
-                    <span class="material-symbols-outlined text-secondary text-xl mt-0.5">construction</span>
-                    <div>
-                      <div class="font-semibold text-xs sm:text-sm">Rénovation Lourde &amp; Réhabilitation TCE</div>
-                      <div class="font-body-sm text-[11px] text-on-surface-variant">Restructuration structurelle, mise aux normes &amp; réaménagement</div>
-                    </div>
-                  </button>
-                </div>
-              </div>
-
-              <!-- Criterion 2: Surface Slider -->
-              <div class="space-y-3">
-                <div class="flex items-center justify-between">
-                  <label for="simSurfaceRange" class="font-headline-sm text-sm sm:text-base font-bold text-on-surface">
-                    2. Superficie estimée couverte
-                  </label>
-                  <div class="flex items-center gap-1.5 bg-surface-container px-3 py-1 rounded border border-surface-container-high">
-                    <input type="number" id="simSurfaceInput" min="80" max="25000" step="10" value="650" class="w-20 text-right font-headline-sm font-bold text-primary bg-transparent focus:outline-none text-base" />
-                    <span class="font-label-mono text-xs text-on-surface font-semibold">m²</span>
-                  </div>
-                </div>
-
-                <input type="range" id="simSurfaceRange" min="100" max="10000" step="50" value="650" class="w-full accent-[#006878] cursor-pointer h-2 bg-surface-container-highest rounded-lg appearance-none" />
-
-                <!-- Presets -->
-                <div class="flex flex-wrap gap-2 pt-1">
-                  <button type="button" class="sim-preset-btn px-2.5 py-1 text-xs rounded bg-surface-container border border-surface-container-high hover:border-primary text-on-surface transition-colors" data-val="250">250 m²</button>
-                  <button type="button" class="sim-preset-btn px-2.5 py-1 text-xs rounded bg-surface-container border border-surface-container-high hover:border-primary text-on-surface transition-colors" data-val="650">650 m²</button>
-                  <button type="button" class="sim-preset-btn px-2.5 py-1 text-xs rounded bg-surface-container border border-surface-container-high hover:border-primary text-on-surface transition-colors" data-val="1500">1 500 m²</button>
-                  <button type="button" class="sim-preset-btn px-2.5 py-1 text-xs rounded bg-surface-container border border-surface-container-high hover:border-primary text-on-surface transition-colors" data-val="3500">3 500 m²</button>
-                  <button type="button" class="sim-preset-btn px-2.5 py-1 text-xs rounded bg-surface-container border border-surface-container-high hover:border-primary text-on-surface transition-colors" data-val="8000">8 000 m²</button>
-                </div>
-              </div>
-
-              <!-- Criterion 3: Prestation & Lot -->
-              <div class="space-y-3">
-                <label class="block font-headline-sm text-sm sm:text-base font-bold text-on-surface">
-                  3. Périmètre de la mission
-                </label>
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="simPrestationGroup">
-                  <button type="button" data-prest="tce" class="sim-prest-btn p-3 rounded-lg border text-left transition-all duration-200 border-primary bg-primary-container/10 text-on-surface">
-                    <div class="font-semibold text-xs sm:text-sm">Tous Corps d'État (TCE)</div>
-                    <div class="font-body-sm text-[11px] text-on-surface-variant mt-0.5">Mission complète clé en main</div>
-                  </button>
-                  <button type="button" data-prest="go" class="sim-prest-btn p-3 rounded-lg border text-left transition-all duration-200 border-surface-container-high hover:border-primary/50 text-on-surface">
-                    <div class="font-semibold text-xs sm:text-sm">Gros Œuvre Seul</div>
-                    <div class="font-body-sm text-[11px] text-on-surface-variant mt-0.5">Fondations &amp; structure béton</div>
-                  </button>
-                  <button type="button" data-prest="so" class="sim-prest-btn p-3 rounded-lg border text-left transition-all duration-200 border-surface-container-high hover:border-primary/50 text-on-surface">
-                    <div class="font-semibold text-xs sm:text-sm">Second Œuvre</div>
-                    <div class="font-body-sm text-[11px] text-on-surface-variant mt-0.5">Lots techniques &amp; finitions</div>
-                  </button>
-                </div>
-              </div>
-
-              <!-- Criterion 4: Region -->
-              <div class="space-y-3">
-                <label for="simRegion" class="block font-headline-sm text-sm sm:text-base font-bold text-on-surface">
-                  4. Localisation du chantier
-                </label>
-                <select id="simRegion" class="w-full px-3.5 py-2.5 border rounded-lg border-surface-container-high bg-surface-container-lowest text-on-surface focus:border-primary focus:ring-1 focus:ring-primary text-xs sm:text-sm">
-                  <option value="casa" selected>Grand Casablanca (Casablanca, Bouskoura, Dar Bouazza, Mohammedia)</option>
-                  <option value="rabat">Région Rabat - Salé - Kénitra</option>
-                  <option value="tanger">Tanger Med &amp; Zone Franche / Nord</option>
-                  <option value="marrakech">Marrakech &amp; Régions Sud</option>
-                  <option value="autre">Autre région du Maroc</option>
-                </select>
-              </div>
-
-            </div>
-
-            <!-- Dynamic Result Card (5 cols) -->
-            <div class="lg:col-span-5 sticky top-28 bg-inverse-surface text-inverse-on-surface p-7 sm:p-8 rounded-xl border border-surface-container-high shadow-2xl flex flex-col justify-between gap-6">
-              <div class="space-y-6">
-                <div class="flex items-center justify-between pb-4 border-b border-surface-container-highest/20">
-                  <span class="font-label-mono text-xs font-bold text-primary-fixed-dim uppercase tracking-wider flex items-center gap-1.5">
-                    <span class="w-2 h-2 rounded-full bg-primary-fixed-dim animate-pulse"></span>
-                    Estimation Immédiate
-                  </span>
-                  <span class="font-label-mono text-[11px] text-tertiary-fixed-dim">Référentiel Maroc 2026</span>
-                </div>
-
-                <!-- Price Box -->
-                <div>
-                  <span class="font-body-sm text-xs text-tertiary-fixed-dim block mb-1">Fourchette budgétaire prévisionnelle</span>
-                  <div class="font-display-xl-mobile sm:font-display-xl text-2xl sm:text-3xl font-extrabold text-surface-container-lowest tracking-tight" id="simPriceOutput">
-                    3 280 000 — 4 200 000 MAD
-                  </div>
-                  <span class="font-label-mono text-[11px] text-primary-fixed-dim block mt-1">Hors Taxes (HT) · Matériaux &amp; Main d'Œuvre qualifiée inclus</span>
-                </div>
-
-                <!-- Specs Breakdown -->
-                <div class="space-y-2.5 pt-4 border-t border-surface-container-highest/20 text-xs">
-                  <div class="flex items-center justify-between">
-                    <span class="text-tertiary-fixed-dim flex items-center gap-1.5">
-                      <span class="material-symbols-outlined text-[16px] text-primary-fixed-dim">schedule</span>
-                      Délai prévisionnel d'exécution
-                    </span>
-                    <span class="font-bold text-surface-container-lowest" id="simDelaiOutput">7 à 9 mois</span>
-                  </div>
-                  <div class="flex items-center justify-between">
-                    <span class="text-tertiary-fixed-dim flex items-center gap-1.5">
-                      <span class="material-symbols-outlined text-[16px] text-primary-fixed-dim">verified</span>
-                      Garantie &amp; Contrôle
-                    </span>
-                    <span class="font-bold text-surface-container-lowest">Norme RPS2011 &amp; LPEE</span>
-                  </div>
-                  <div class="flex items-center justify-between">
-                    <span class="text-tertiary-fixed-dim flex items-center gap-1.5">
-                      <span class="material-symbols-outlined text-[16px] text-primary-fixed-dim">engineering</span>
-                      Assistance technique
-                    </span>
-                    <span class="font-bold text-surface-container-lowest">Conducteur dédié 100%</span>
-                  </div>
-                </div>
-
-                <div class="p-3.5 rounded bg-surface-container-highest/10 border border-surface-container-highest/15 text-[11px] text-tertiary-fixed-dim leading-relaxed">
-                  ⓘ <em>Cette projection est une estimation d'ordre préliminaire. Notre bureau d'études établit un avant-métré contractuel sur plans d'architecte et études géotechniques.</em>
-                </div>
-              </div>
-
-              <!-- CTA Actions -->
-              <div class="space-y-3 pt-4 border-t border-surface-container-highest/20">
-                <a id="simSubmitDossierBtn" href="contact.html" class="w-full inline-flex items-center justify-center gap-2 bg-primary-container text-on-surface hover:brightness-110 font-bold py-3.5 px-5 rounded-lg text-xs uppercase tracking-wider shadow-lg transition-all text-center">
-                  <span>Transmettre ce dossier d'étude</span>
-                  <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
-                </a>
-
-                <a id="simWhatsappBtn" href="https://wa.me/212618392328" target="_blank" class="w-full inline-flex items-center justify-center gap-2 bg-surface-container-highest/20 text-surface-container-lowest hover:bg-surface-container-highest/30 font-semibold py-3 px-5 rounded-lg text-xs tracking-wider transition-all border border-surface-container-highest/30">
-                  <span class="material-symbols-outlined text-emerald-400 text-[18px]">chat</span>
-                  <span>Partager le chiffrage sur WhatsApp</span>
-                </a>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </section>
-
-      <!-- 6. NOTRE ENGAGEMENT -->
-      <section class="relative w-full bg-surface-container-lowest border-b border-surface-container-high">
-        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-20">
-          <div class="flex flex-col gap-3 max-w-3xl mb-14">
-            <div class="flex items-center gap-2">
-              <span class="w-1.5 h-1.5 bg-primary-container rounded-sm"></span>
-              <span class="font-label-mono text-label-mono text-primary font-semibold uppercase tracking-wider">Notre engagement</span>
-            </div>
-            <h2 class="font-headline-lg text-2xl sm:text-headline-lg text-on-surface font-bold">
-              Qualité, sécurité et maîtrise des travaux
-            </h2>
-            <p class="font-body-md text-body-md text-on-surface-variant">
-              Nous plaçons l’exigence, la rigueur et la sécurité au cœur de chaque projet pour livrer des ouvrages durables, conformes et performants.
-            </p>
-          </div>
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <!-- Card 01 -->
-            <div class="p-6 bg-surface rounded shadow-sm border border-surface-container-high flex flex-col justify-between">
-              <div>
-                <span class="font-display-xl-mobile text-3xl font-bold text-primary-container block mb-4">01</span>
-                <h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">Conformité aux normes</h3>
-                <p class="font-body-sm text-body-sm text-on-surface-variant">
-                  Respect rigoureux des réglementations parasismiques marocaines RPS2011 et des Normes Marocaines (NM).
-                </p>
-              </div>
-              <div class="pt-6 mt-6 border-t border-surface-container-high">
-                <a class="font-label-md text-label-md text-primary font-semibold hover:underline inline-flex items-center gap-1" href="guide-normes-parasismiques-rps2011.html">
-                  <span>En savoir plus</span>
-                  <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
-                </a>
-              </div>
-            </div>
-
-            <!-- Card 02 -->
-            <div class="p-6 bg-surface rounded shadow-sm border border-surface-container-high flex flex-col justify-between">
-              <div>
-                <span class="font-display-xl-mobile text-3xl font-bold text-primary-container block mb-4">02</span>
-                <h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">Contrôles techniques</h3>
-                <p class="font-body-sm text-body-sm text-on-surface-variant">
-                  Essais de sol, écrasements d’éprouvettes béton et validation continue avec des laboratoires agréés (LPEE).
-                </p>
-              </div>
-              <div class="pt-6 mt-6 border-t border-surface-container-high">
-                <a class="font-label-md text-label-md text-primary font-semibold hover:underline inline-flex items-center gap-1" href="qualite-normes-lpee.html">
-                  <span>En savoir plus</span>
-                  <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
-                </a>
-              </div>
-            </div>
-
-            <!-- Card 03 -->
-            <div class="p-6 bg-surface rounded shadow-sm border border-surface-container-high flex flex-col justify-between">
-              <div>
-                <span class="font-display-xl-mobile text-3xl font-bold text-primary-container block mb-4">03</span>
-                <h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">Assurance &amp; garantie</h3>
-                <p class="font-body-sm text-body-sm text-on-surface-variant">
-                  Couverture complète Tous Risques Chantier (TRC), Responsabilité Civile et garantie décennale systématique.
-                </p>
-              </div>
-              <div class="pt-6 mt-6 border-t border-surface-container-high">
-                <a class="font-label-md text-label-md text-primary font-semibold hover:underline inline-flex items-center gap-1" href="contact.html">
-                  <span>En savoir plus</span>
-                  <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
-                </a>
-              </div>
-            </div>
-
-            <!-- Card 04 -->
-            <div class="p-6 bg-surface rounded shadow-sm border border-surface-container-high flex flex-col justify-between">
-              <div>
-                <span class="font-display-xl-mobile text-3xl font-bold text-primary-container block mb-4">04</span>
-                <h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">Démarche HSE</h3>
-                <p class="font-body-sm text-body-sm text-on-surface-variant">
-                  Port des EPI obligatoire, protocoles de sécurité rigoureux et respect strict des conditions de travail sur le terrain.
-                </p>
-              </div>
-              <div class="pt-6 mt-6 border-t border-surface-container-high">
-                <a class="font-label-md text-label-md text-primary font-semibold hover:underline inline-flex items-center gap-1" href="securite-hse-chantiers.html">
-                  <span>En savoir plus</span>
-                  <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 7. VALEURS -->
-      <section class="relative w-full bg-surface border-b border-surface-container-high">
-        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-20">
-          <div class="flex flex-col gap-3 max-w-3xl mb-14">
-            <div class="flex items-center gap-2">
-              <span class="w-1.5 h-1.5 bg-primary-container rounded-sm"></span>
-              <span class="font-label-mono text-label-mono text-primary font-semibold uppercase tracking-wider">Nos principes directeurs</span>
-            </div>
-            <h2 class="font-headline-lg text-2xl sm:text-headline-lg text-on-surface font-bold">
-              Les valeurs qui guident chaque chantier
-            </h2>
-            <p class="font-body-md text-body-md text-on-surface-variant">
-              Une culture d’ingénierie et de rigueur opérationnelle partagée par l’ensemble de nos équipes.
-            </p>
-          </div>
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <!-- Valeur 1 -->
-            <div class="p-7 bg-surface-container-lowest rounded shadow-sm border border-surface-container-high overflow-hidden">
-              <div class="h-32 -mx-7 -mt-7 mb-5 overflow-hidden">
-                <img src="assets/images/eng-qualite.jpg" alt="Qualité d'exécution TG2D" class="w-full h-full object-cover" decoding="async" loading="lazy" />
-              </div>
-              <div class="w-10 h-10 rounded bg-surface flex items-center justify-center text-primary mb-5">
-                <span class="material-symbols-outlined text-[24px]">verified</span>
-              </div>
-              <h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">Qualité</h3>
-              <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
-                Nous accordons une importance particulière à la qualité des matériaux, à la précision de l’exécution et au respect des exigences techniques du projet.
-              </p>
-            </div>
-
-            <!-- Valeur 2 -->
-            <div class="p-7 bg-surface-container-lowest rounded shadow-sm border border-surface-container-high overflow-hidden">
-              <div class="h-32 -mx-7 -mt-7 mb-5 overflow-hidden">
-                <img src="assets/images/eng-rigueur.jpg" alt="Rigueur et organisation chantier TG2D" class="w-full h-full object-cover" decoding="async" loading="lazy" />
-              </div>
-              <div class="w-10 h-10 rounded bg-surface flex items-center justify-center text-primary mb-5">
-                <span class="material-symbols-outlined text-[24px]">rule</span>
-              </div>
-              <h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">Rigueur</h3>
-              <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
-                Une construction réussie nécessite une organisation rigoureuse. Nos équipes assurent le suivi et la coordination des différentes phases du chantier.
-              </p>
-            </div>
-
-            <!-- Valeur 3 -->
-            <div class="p-7 bg-surface-container-lowest rounded shadow-sm border border-surface-container-high overflow-hidden">
-              <div class="h-32 -mx-7 -mt-7 mb-5 overflow-hidden">
-                <img src="assets/images/eng-delais.jpg" alt="Respect des délais d'exécution TG2D" class="w-full h-full object-cover" decoding="async" loading="lazy" />
-              </div>
-              <div class="w-10 h-10 rounded bg-surface flex items-center justify-center text-primary mb-5">
-                <span class="material-symbols-outlined text-[24px]">schedule</span>
-              </div>
-              <h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">Respect des délais</h3>
-              <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
-                Nous intégrons la planification et la coordination des différents intervenants afin de contribuer au respect du calendrier défini pour chaque projet.
-              </p>
-            </div>
-
-            <!-- Valeur 4 -->
-            <div class="p-7 bg-surface-container-lowest rounded shadow-sm border border-surface-container-high">
-              <div class="w-10 h-10 rounded bg-surface flex items-center justify-center text-primary mb-5">
-                <span class="material-symbols-outlined text-[24px]">visibility</span>
-              </div>
-              <h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">Transparence</h3>
-              <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
-                Nous privilégions une communication claire avec nos clients et partenaires afin de maintenir une bonne visibilité sur l’avancement du projet.
-              </p>
-            </div>
-
-            <!-- Valeur 5 -->
-            <div class="p-7 bg-surface-container-lowest rounded shadow-sm border border-surface-container-high">
-              <div class="w-10 h-10 rounded bg-surface flex items-center justify-center text-primary mb-5">
-                <span class="material-symbols-outlined text-[24px]">shield_with_heart</span>
-              </div>
-              <h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">Sécurité</h3>
-              <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
-                La sécurité des collaborateurs, des intervenants et des installations constitue un élément essentiel de notre approche du chantier.
-              </p>
-            </div>
-
-            <!-- Valeur 6 -->
-            <div class="p-7 bg-surface-container-lowest rounded shadow-sm border border-surface-container-high">
-              <div class="w-10 h-10 rounded bg-surface flex items-center justify-center text-primary mb-5">
-                <span class="material-symbols-outlined text-[24px]">handshake</span>
-              </div>
-              <h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">Engagement</h3>
-              <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
-                Nous considérons chaque projet comme un engagement à long terme avec notre client. Notre objectif est de construire une relation basée sur la confiance.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 8. POURQUOI TG2D ? -->
-      <section class="relative w-full bg-surface-container-lowest border-b border-surface-container-high">
-        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-20">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            <div class="lg:col-span-5 flex flex-col gap-4">
-              <div class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 bg-primary-container rounded-sm"></span>
-                <span class="font-label-mono text-label-mono text-primary font-semibold uppercase tracking-wider">Pourquoi TG2D ?</span>
-              </div>
-              <h2 class="font-headline-lg text-2xl sm:text-headline-lg text-on-surface font-bold">
-                Un partenaire unique pour vos projets de construction
-              </h2>
-              <p class="font-body-md text-body-md text-on-surface-variant">
-                Faire appel à TG2D, c'est choisir un interlocuteur unique capable de piloter l'ensemble des dimensions techniques, administratives et calendaires de vos ouvrages.
-              </p>
-              <div class="pt-4">
-                <a class="inline-flex items-center justify-center bg-inverse-surface text-inverse-on-surface px-6 py-3 rounded font-label-md text-label-md uppercase tracking-wider hover:bg-on-surface transition-colors" href="contact.html">
-                  Discuter avec nos ingénieurs
-                </a>
-              </div>
-            </div>
-            <div class="lg:col-span-7 flex flex-col gap-4">
-              <!-- 5 Reasons -->
-              <div class="p-5 bg-surface rounded border border-surface-container-high flex items-start gap-4">
-                <span class="font-label-mono text-label-mono font-bold text-primary px-2.5 py-1 bg-surface-container rounded shrink-0">01</span>
-                <div>
-                  <h4 class="font-title-md text-title-md text-on-surface mb-1 font-semibold">Une approche tous corps d’état</h4>
-                  <p class="font-body-sm text-body-sm text-on-surface-variant">Coordination globale fluide assurant la parfaite synchronisation des différents corps de métier sans rupture de chaîne.</p>
-                </div>
-              </div>
-              <div class="p-5 bg-surface rounded border border-surface-container-high flex items-start gap-4">
-                <span class="font-label-mono text-label-mono font-bold text-primary px-2.5 py-1 bg-surface-container rounded shrink-0">02</span>
-                <div>
-                  <h4 class="font-title-md text-title-md text-on-surface mb-1 font-semibold">Une équipe expérimentée</h4>
-                  <p class="font-body-sm text-body-sm text-on-surface-variant">Plus de 20 années d’expérience cumulée dans le développement immobilier, l’ingénierie et le pilotage de travaux majeurs.</p>
-                </div>
-              </div>
-              <div class="p-5 bg-surface rounded border border-surface-container-high flex items-start gap-4">
-                <span class="font-label-mono text-label-mono font-bold text-primary px-2.5 py-1 bg-surface-container rounded shrink-0">03</span>
-                <div>
-                  <h4 class="font-title-md text-title-md text-on-surface mb-1 font-semibold">Une expérience régionale concrète</h4>
-                  <p class="font-body-sm text-body-sm text-on-surface-variant">Projets emblématiques déjà concrétisés à Casablanca, Dar Bouazza, Bouskoura et zones industrielles périphériques.</p>
-                </div>
-              </div>
-              <div class="p-5 bg-surface rounded border border-surface-container-high flex items-start gap-4">
-                <span class="font-label-mono text-label-mono font-bold text-primary px-2.5 py-1 bg-surface-container rounded shrink-0">04</span>
-                <div>
-                  <h4 class="font-title-md text-title-md text-on-surface mb-1 font-semibold">Une capacité d’intervention nationale</h4>
-                  <p class="font-body-sm text-body-sm text-on-surface-variant">Mobilité technique et logistique structurée pour déployer des chantiers dans différentes régions du Maroc.</p>
-                </div>
-              </div>
-              <div class="p-5 bg-surface rounded border border-surface-container-high flex items-start gap-4">
-                <span class="font-label-mono text-label-mono font-bold text-primary px-2.5 py-1 bg-surface-container rounded shrink-0">05</span>
-                <div>
-                  <h4 class="font-title-md text-title-md text-on-surface mb-1 font-semibold">Une vision orientée client</h4>
-                  <p class="font-body-sm text-body-sm text-on-surface-variant">Compréhension approfondie de vos objectifs économiques, opérationnels et fonctionnels avant le premier coup de pioche.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 8b. PRÉSENCE RÉGIONALE & CARTE INTERACTIVE DES CHANTIERS -->
-      <section class="relative w-full bg-surface border-b border-surface-container-high overflow-hidden" id="chantiers-maroc">
-        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-20">
-          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-            <div class="flex flex-col gap-3 max-w-2xl">
-              <div class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 bg-primary-container rounded-sm"></span>
-                <span class="font-label-mono text-label-mono text-primary font-semibold uppercase tracking-wider">Rayonnement National</span>
-              </div>
-              <h2 class="font-headline-lg text-2xl sm:text-headline-lg text-on-surface font-bold">
-                Présence territoriale &amp; déploiement de chantiers
-              </h2>
-              <p class="font-body-md text-body-md text-on-surface-variant">
-                Ancrée au cœur économique de Casablanca, TG2D déploie ses équipes d'ingénieurs et ses moyens matériels à travers les principaux pôles d'activité du Royaume du Maroc.
-              </p>
-            </div>
-            
-            <!-- Filter Pills -->
-            <div class="flex flex-wrap gap-2 self-start md:self-end" id="mapPillGroup">
-              <button type="button" class="map-city-pill px-3 py-1.5 rounded-full text-xs font-semibold bg-inverse-surface text-surface-container-lowest transition-all" data-city="casa">Casablanca &amp; Grand Casa</button>
-              <button type="button" class="map-city-pill px-3 py-1.5 rounded-full text-xs font-semibold bg-surface-container hover:bg-surface-container-high text-on-surface transition-all" data-city="darbouazza">Dar Bouazza</button>
-              <button type="button" class="map-city-pill px-3 py-1.5 rounded-full text-xs font-semibold bg-surface-container hover:bg-surface-container-high text-on-surface transition-all" data-city="bouskoura">Bouskoura</button>
-              <button type="button" class="map-city-pill px-3 py-1.5 rounded-full text-xs font-semibold bg-surface-container hover:bg-surface-container-high text-on-surface transition-all" data-city="tanger">Tanger Med</button>
-              <button type="button" class="map-city-pill px-3 py-1.5 rounded-full text-xs font-semibold bg-surface-container hover:bg-surface-container-high text-on-surface transition-all" data-city="rabat">Rabat</button>
-            </div>
-          </div>
-
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <!-- Interactive Visual Map Card (7 cols) -->
-            <div class="lg:col-span-7 bg-surface-container-lowest p-6 sm:p-8 rounded-xl border border-surface-container-high shadow-sm relative overflow-hidden">
-              <div class="relative w-full h-[320px] sm:h-[400px] flex items-center justify-center bg-gradient-to-br from-[#0b1320] via-[#0f1b2f] to-[#070b14] rounded-lg border border-surface-container-high/40 overflow-hidden">
-                <!-- Morocco stylized interactive nodes SVG -->
-                <svg viewBox="0 0 500 420" class="w-full h-full max-h-[380px] select-none" xmlns="http://www.w3.org/2000/svg">
-                  <!-- Abstract Moroccan coastline path -->
-                  <path d="M 230,30 Q 255,45 280,35 T 310,60 T 290,100 T 260,110 T 225,125 T 195,145 T 180,180 T 160,220 T 140,270 T 110,330 T 80,390" fill="none" stroke="#1d2e4a" stroke-width="2.5" stroke-dasharray="4,4" />
-                  
-                  <!-- Geographic polygon highlight (Morocco territory silhouette accent) -->
-                  <polygon points="275,36 305,58 290,95 240,115 200,140 180,175 160,225 140,280 120,330 150,340 180,320 220,290 270,260 330,220 370,180 380,110 320,60" fill="rgba(0,194,255,0.04)" stroke="rgba(0,194,255,0.15)" stroke-width="1.5" />
-
-                  <!-- City Node: Tanger Med (top) -->
-                  <g class="map-node cursor-pointer transition-all duration-300" data-city="tanger" transform="translate(278, 40)">
-                    <circle r="12" fill="rgba(0,194,255,0.2)" class="animate-ping" />
-                    <circle r="6" fill="#00c2ff" stroke="#ffffff" stroke-width="2" />
-                    <text x="12" y="4" fill="#ffffff" font-size="11" font-weight="600" font-family="Inter, sans-serif">Tanger Med</text>
-                  </g>
-
-                  <!-- City Node: Rabat -->
-                  <g class="map-node cursor-pointer transition-all duration-300" data-city="rabat" transform="translate(225, 125)">
-                    <circle r="5" fill="#46d7f4" stroke="#ffffff" stroke-width="1.5" />
-                    <text x="12" y="4" fill="#bac8d4" font-size="10" font-weight="600" font-family="Inter, sans-serif">Rabat</text>
-                  </g>
-
-                  <!-- City Node: Casablanca (HQ - Large Active Node) -->
-                  <g class="map-node cursor-pointer transition-all duration-300 active" data-city="casa" transform="translate(195, 145)">
-                    <circle r="18" fill="rgba(8,188,216,0.3)" class="animate-pulse" />
-                    <circle r="9" fill="#08bcd8" stroke="#ffffff" stroke-width="2.5" />
-                    <text x="-95" y="4" fill="#ffffff" font-size="12" font-weight="700" font-family="Inter, sans-serif">Casablanca ★</text>
-                  </g>
-
-                  <!-- City Node: Dar Bouazza -->
-                  <g class="map-node cursor-pointer transition-all duration-300" data-city="darbouazza" transform="translate(182, 160)">
-                    <circle r="5" fill="#46d7f4" stroke="#ffffff" stroke-width="1.5" />
-                    <text x="-80" y="16" fill="#bac8d4" font-size="10" font-family="Inter, sans-serif">Dar Bouazza</text>
-                  </g>
-
-                  <!-- City Node: Bouskoura -->
-                  <g class="map-node cursor-pointer transition-all duration-300" data-city="bouskoura" transform="translate(208, 168)">
-                    <circle r="5" fill="#46d7f4" stroke="#ffffff" stroke-width="1.5" />
-                    <text x="12" y="14" fill="#bac8d4" font-size="10" font-family="Inter, sans-serif">Bouskoura</text>
-                  </g>
-
-                  <!-- City Node: Marrakech -->
-                  <g class="map-node cursor-pointer transition-all duration-300" data-city="marrakech" transform="translate(185, 230)">
-                    <circle r="5" fill="#52606a" stroke="#ffffff" stroke-width="1.5" />
-                    <text x="12" y="4" fill="#bac8d4" font-size="10" font-family="Inter, sans-serif">Marrakech</text>
-                  </g>
-                </svg>
-
-                <div class="absolute bottom-4 left-4 bg-inverse-surface/85 backdrop-blur-md px-3 py-1.5 rounded text-[11px] font-label-mono text-tertiary-fixed-dim border border-surface-container-highest/20 flex items-center gap-2">
-                  <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-                  <span>Chantiers &amp; Déploiements Actifs</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Dynamic City Detail Card (5 cols) -->
-            <div class="lg:col-span-5 bg-surface-container-lowest p-7 sm:p-8 rounded-xl border border-surface-container-high shadow-sm flex flex-col justify-between gap-6" id="cityDetailCard">
-              <div class="space-y-4">
-                <div class="flex items-center justify-between pb-3 border-b border-surface-container-high">
-                  <span class="font-label-mono text-xs font-bold text-primary uppercase tracking-wider" id="cityRegionTag">Pôle Économique Métropolitain</span>
-                  <span class="font-label-mono text-xs text-secondary" id="cityZipTag">Région Casablanca-Settat</span>
-                </div>
-                <h3 class="font-headline-lg text-2xl font-bold text-on-surface" id="cityName">
-                  Grand Casablanca &amp; Siège
-                </h3>
-                <p class="font-body-md text-sm text-on-surface-variant leading-relaxed" id="cityDesc">
-                  Cœur névralgique des opérations de TG2D. Conduite continue de chantiers résidentiels haut standing, réhabilitation de plateaux d'affaires et pilotage des équipes d'ingénierie centrale.
-                </p>
-
-                <!-- Project badges in this area -->
-                <div class="space-y-2 pt-2" id="cityKeyProjects">
-                  <div class="p-3 rounded bg-surface border border-surface-container-high flex items-center justify-between text-xs">
-                    <span class="font-semibold text-on-surface">Villas Haut Standing</span>
-                    <span class="font-label-mono text-primary font-bold">TCE Clé en main</span>
-                  </div>
-                  <div class="p-3 rounded bg-surface border border-surface-container-high flex items-center justify-between text-xs">
-                    <span class="font-semibold text-on-surface">Réhabilitation Sièges Sociaux</span>
-                    <span class="font-label-mono text-primary font-bold">Rénovation Lourde</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="pt-4 border-t border-surface-container-high flex items-center justify-between">
-                <span class="font-label-mono text-xs text-secondary">Intervention rapide 24h</span>
-                <a href="contact.html" class="inline-flex items-center gap-1 font-label-md text-xs font-bold text-primary hover:underline">
-                  <span>Étudier un projet dans cette zone</span>
-                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-                </a>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </section>
-
-      <!-- 9. CHIFFRES CLÉS -->
-      <section class="relative w-full bg-inverse-surface text-inverse-on-surface border-b border-inverse-surface">
-        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-20">
-          <div class="flex flex-col gap-3 max-w-2xl mb-14">
-            <div class="flex items-center gap-2">
-              <span class="w-1.5 h-1.5 bg-primary-container rounded-sm"></span>
-              <span class="font-label-mono text-label-mono text-primary-fixed-dim uppercase tracking-wider">Repères chiffrés</span>
-            </div>
-            <h2 class="font-headline-lg text-2xl sm:text-headline-lg text-surface-container-lowest font-bold">
-              TG2D en quelques chiffres
-            </h2>
-          </div>
-          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
-            <!-- Stat 1 -->
-            <div class="p-5 bg-surface-container-lowest/5 rounded border border-surface-container-lowest/10 flex flex-col justify-between">
-              <span class="font-display-xl-mobile text-3xl font-bold text-primary-container block">+3 ans</span>
-              <span class="font-body-sm text-body-sm text-tertiary-fixed-dim mt-2 block">d’expérience dans le secteur de la construction</span>
-            </div>
-            <!-- Stat 2 -->
-            <div class="p-5 bg-surface-container-lowest/5 rounded border border-surface-container-lowest/10 flex flex-col justify-between">
-              <span class="font-display-xl-mobile text-3xl font-bold text-primary-container block">+20 ans</span>
-              <span class="font-body-sm text-body-sm text-tertiary-fixed-dim mt-2 block">d’expérience dans le développement immobilier</span>
-            </div>
-            <!-- Stat 3 -->
-            <div class="p-5 bg-surface-container-lowest/5 rounded border border-surface-container-lowest/10 flex flex-col justify-between">
-              <span class="font-headline-lg text-2xl font-bold text-surface-container-lowest block">Casablanca</span>
-              <span class="font-body-sm text-body-sm text-tertiary-fixed-dim mt-2 block">notre implantation historique</span>
-            </div>
-            <!-- Stat 4 -->
-            <div class="p-5 bg-surface-container-lowest/5 rounded border border-surface-container-lowest/10 flex flex-col justify-between">
-              <span class="font-headline-lg text-2xl font-bold text-surface-container-lowest block">Grand Casa</span>
-              <span class="font-body-sm text-body-sm text-tertiary-fixed-dim mt-2 block">une région majeure de notre expérience</span>
-            </div>
-            <!-- Stat 5 -->
-            <div class="p-5 bg-surface-container-lowest/5 rounded border border-surface-container-lowest/10 flex flex-col justify-between">
-              <span class="font-headline-lg text-2xl font-bold text-surface-container-lowest block">Maroc</span>
-              <span class="font-body-sm text-body-sm text-tertiary-fixed-dim mt-2 block">capacité d’intervention à l’échelle nationale</span>
-            </div>
-            <!-- Stat 6 -->
-            <div class="p-5 bg-surface-container-lowest/5 rounded border border-surface-container-lowest/10 flex flex-col justify-between">
-              <span class="font-headline-lg text-2xl font-bold text-primary-container block">T.C.E.</span>
-              <span class="font-body-sm text-body-sm text-tertiary-fixed-dim mt-2 block">une approche globale de la construction</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 10. NOTRE APPROCHE (5-Step Process) -->
-      <section class="relative w-full bg-surface border-b border-surface-container-high">
-        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-20">
-          <div class="flex flex-col gap-3 max-w-3xl mb-16">
-            <div class="flex items-center gap-2">
-              <span class="w-1.5 h-1.5 bg-primary-container rounded-sm"></span>
-              <span class="font-label-mono text-label-mono text-primary font-semibold uppercase tracking-wider">Notre approche</span>
-            </div>
-            <h2 class="font-headline-lg text-2xl sm:text-headline-lg text-on-surface font-bold">
-              De votre vision à la réalisation
-            </h2>
-            <p class="font-body-md text-body-md text-on-surface-variant">
-              Chaque projet commence par l’écoute. Nous analysons les besoins du client, les contraintes du site, les exigences techniques et les objectifs du projet afin de mettre en place une organisation adaptée.
-            </p>
-          </div>
-          <div class="grid grid-cols-1 md:grid-cols-5 gap-6">
-            <!-- Step 1 -->
-            <div class="p-6 bg-surface-container-lowest rounded shadow-sm border border-surface-container-high flex flex-col justify-between">
-              <div>
-                <span class="font-label-mono text-label-mono font-bold text-primary px-2.5 py-1 bg-surface-container rounded inline-block mb-4">ÉTAPE 01</span>
-                <h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">Écoute &amp; analyse</h3>
-                <p class="font-body-sm text-body-sm text-on-surface-variant">
-                  Comprendre votre projet, vos objectifs et vos contraintes techniques ou financières.
-                </p>
-              </div>
-              <div class="pt-6 mt-6 border-t border-surface-container-high flex items-center gap-2 font-label-mono text-label-mono text-secondary">
-                <span class="material-symbols-outlined text-[16px] text-primary-container">psychology</span>
-                <span>CADRAGE INITIAL</span>
-              </div>
-            </div>
-
-            <!-- Step 2 -->
-            <div class="p-6 bg-surface-container-lowest rounded shadow-sm border border-surface-container-high flex flex-col justify-between">
-              <div>
-                <span class="font-label-mono text-label-mono font-bold text-primary px-2.5 py-1 bg-surface-container rounded inline-block mb-4">ÉTAPE 02</span>
-                <h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">Préparation</h3>
-                <p class="font-body-sm text-body-sm text-on-surface-variant">
-                  Définir les besoins techniques, les ressources matérielles et l’organisation du chantier.
-                </p>
-              </div>
-              <div class="pt-6 mt-6 border-t border-surface-container-high flex items-center gap-2 font-label-mono text-label-mono text-secondary">
-                <span class="material-symbols-outlined text-[16px] text-primary-container">assignment</span>
-                <span>PLANIFICATION</span>
-              </div>
-            </div>
-
-            <!-- Step 3 -->
-            <div class="p-6 bg-surface-container-lowest rounded shadow-sm border border-surface-container-high flex flex-col justify-between">
-              <div>
-                <span class="font-label-mono text-label-mono font-bold text-primary px-2.5 py-1 bg-surface-container rounded inline-block mb-4">ÉTAPE 03</span>
-                <h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">Coordination</h3>
-                <p class="font-body-sm text-body-sm text-on-surface-variant">
-                  Mobiliser et coordonner les différents corps de métier, intervenants et bureaux d'études.
-                </p>
-              </div>
-              <div class="pt-6 mt-6 border-t border-surface-container-high flex items-center gap-2 font-label-mono text-label-mono text-secondary">
-                <span class="material-symbols-outlined text-[16px] text-primary-container">hub</span>
-                <span>PILOTAGE FLUIDE</span>
-              </div>
-            </div>
-
-            <!-- Step 4 -->
-            <div class="p-6 bg-surface-container-lowest rounded shadow-sm border border-surface-container-high flex flex-col justify-between">
-              <div>
-                <span class="font-label-mono text-label-mono font-bold text-primary px-2.5 py-1 bg-surface-container rounded inline-block mb-4">ÉTAPE 04</span>
-                <h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">Réalisation</h3>
-                <p class="font-body-sm text-body-sm text-on-surface-variant">
-                  Assurer le suivi des travaux avec une attention constante portée à la qualité et à la conformité.
-                </p>
-              </div>
-              <div class="pt-6 mt-6 border-t border-surface-container-high flex items-center gap-2 font-label-mono text-label-mono text-secondary">
-                <span class="material-symbols-outlined text-[16px] text-primary-container">engineering</span>
-                <span>EXÉCUTION NORMÉE</span>
-              </div>
-            </div>
-
-            <!-- Step 5 -->
-            <div class="p-6 bg-surface-container-lowest rounded shadow-sm border border-surface-container-high flex flex-col justify-between">
-              <div>
-                <span class="font-label-mono text-label-mono font-bold text-primary px-2.5 py-1 bg-surface-container rounded inline-block mb-4">ÉTAPE 05</span>
-                <h3 class="font-headline-sm text-headline-sm text-on-surface mb-2 font-semibold">Livraison</h3>
-                <p class="font-body-sm text-body-sm text-on-surface-variant">
-                  Finaliser le projet et accompagner le client jusqu’à la réception officielle des travaux.
-                </p>
-              </div>
-              <div class="pt-6 mt-6 border-t border-surface-container-high flex items-center gap-2 font-label-mono text-label-mono text-secondary">
-                <span class="material-symbols-outlined text-[16px] text-primary-container">key</span>
-                <span>RÉCEPTION SANS RÉSERVE</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 11. CLIENTS & PARTENAIRES -->
-      <section class="relative w-full bg-surface-container-lowest border-b border-surface-container-high">
-        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-20">
-          <div class="flex flex-col gap-3 max-w-3xl mb-14">
-            <div class="flex items-center gap-2">
-              <span class="w-1.5 h-1.5 bg-primary-container rounded-sm"></span>
-              <span class="font-label-mono text-label-mono text-primary font-semibold uppercase tracking-wider">Nos clients &amp; partenaires</span>
-            </div>
-            <h2 class="font-headline-lg text-2xl sm:text-headline-lg text-on-surface font-bold">
-              Des partenaires de confiance à travers tout le Royaume
-            </h2>
-            <p class="font-body-md text-body-md text-on-surface-variant">
-              TG2D accompagne différents profils de clients et donneurs d’ordre : particuliers, entreprises, promoteurs immobiliers, investisseurs, acteurs commerciaux et opérateurs logistiques.
-            </p>
-          </div>
-
-          <!-- Client Types Badges / Grid -->
-          <div class="mb-12">
-            <span class="font-label-mono text-label-mono text-secondary uppercase tracking-widest block mb-4">Profils de clients accompagnés</span>
-            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-              <div class="p-4 bg-surface rounded text-center border border-surface-container-high flex flex-col items-center justify-center gap-2">
-                <span class="material-symbols-outlined text-[24px] text-primary">person</span>
-                <span class="font-title-md text-title-md text-on-surface font-medium">Particuliers</span>
-              </div>
-              <div class="p-4 bg-surface rounded text-center border border-surface-container-high flex flex-col items-center justify-center gap-2">
-                <span class="material-symbols-outlined text-[24px] text-primary">corporate_fare</span>
-                <span class="font-title-md text-title-md text-on-surface font-medium">Entreprises</span>
-              </div>
-              <div class="p-4 bg-surface rounded text-center border border-surface-container-high flex flex-col items-center justify-center gap-2">
-                <span class="material-symbols-outlined text-[24px] text-primary">apartment</span>
-                <span class="font-title-md text-title-md text-on-surface font-medium">Promoteurs</span>
-              </div>
-              <div class="p-4 bg-surface rounded text-center border border-surface-container-high flex flex-col items-center justify-center gap-2">
-                <span class="material-symbols-outlined text-[24px] text-primary">account_balance</span>
-                <span class="font-title-md text-title-md text-on-surface font-medium">Investisseurs</span>
-              </div>
-              <div class="p-4 bg-surface rounded text-center border border-surface-container-high flex flex-col items-center justify-center gap-2">
-                <span class="material-symbols-outlined text-[24px] text-primary">shopping_bag</span>
-                <span class="font-title-md text-title-md text-on-surface font-medium">Commerciaux</span>
-              </div>
-              <div class="p-4 bg-surface rounded text-center border border-surface-container-high flex flex-col items-center justify-center gap-2">
-                <span class="material-symbols-outlined text-[24px] text-primary">local_shipping</span>
-                <span class="font-title-md text-title-md text-on-surface leading-snug font-medium">Logisticiens</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Ecosystem Section -->
-          <div class="p-8 bg-surface rounded border border-surface-container-high">
-            <span class="font-label-mono text-label-mono text-primary font-semibold uppercase tracking-widest block mb-6">Écosystème &amp; Parties prenantes</span>
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
-              <div class="flex items-center gap-3">
-                <span class="w-2 h-2 rounded-full bg-primary-container shrink-0"></span>
-                <span class="font-body-md text-body-md text-on-surface font-medium">Architectes &amp; Maîtrises d’Œuvre</span>
-              </div>
-              <div class="flex items-center gap-3">
-                <span class="w-2 h-2 rounded-full bg-primary-container shrink-0"></span>
-                <span class="font-body-md text-body-md text-on-surface font-medium">Bureaux d’Études Techniques (BET)</span>
-              </div>
-              <div class="flex items-center gap-3">
-                <span class="w-2 h-2 rounded-full bg-primary-container shrink-0"></span>
-                <span class="font-body-md text-body-md text-on-surface font-medium">Entreprises Générales Partenaires</span>
-              </div>
-              <div class="flex items-center gap-3">
-                <span class="w-2 h-2 rounded-full bg-primary-container shrink-0"></span>
-                <span class="font-body-md text-body-md text-on-surface font-medium">Écosystème BTP au Maroc</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 12. CTA FINAL -->
-      <section class="relative w-full bg-inverse-surface text-inverse-on-surface overflow-hidden" id="contact">
-        <div class="absolute inset-0 z-0">
-          <img alt="Ingénieur supervision chantier TG2D" class="w-full h-full object-cover object-top opacity-20" src="assets/images/cta-worker-safety-jacket.jpg" decoding="async" loading="lazy" />
-          <div class="absolute inset-0 bg-gradient-to-r from-inverse-surface via-inverse-surface/95 to-inverse-surface/85"></div>
-        </div>
-        <div class="absolute inset-0 opacity-5 pointer-events-none z-[1]">
-          <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <pattern height="32" id="cta-grid-2" patternUnits="userSpaceOnUse" width="32">
-                <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-width="0.8"></path>
-              </pattern>
-            </defs>
-            <rect fill="url(#cta-grid-2)" height="100%" width="100%"></rect>
-          </svg>
-        </div>
-        <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 py-20 lg:py-24">
-          <div class="max-w-3xl flex flex-col gap-6">
-            <div class="flex items-center gap-3">
-              <span class="w-2 h-2 rounded-full bg-primary-container"></span>
-              <span class="font-label-mono text-label-mono text-primary-fixed-dim tracking-widest uppercase">
-                Notre Projet, Notre Engagement
-              </span>
-            </div>
-            <h2 class="font-headline-lg text-2xl sm:text-headline-lg text-surface-container-lowest font-bold">
-              Vous avez un projet ? Construisons-le ensemble.
-            </h2>
-            <p class="font-body-lg text-body-lg text-tertiary-fixed-dim">
-              Vous avez un projet résidentiel, commercial, industriel ou logistique au Maroc ? TG2D met son expertise, ses équipes et son savoir-faire au service de votre projet. Que vous soyez particulier, entreprise, promoteur ou investisseur, nous sommes à votre disposition pour étudier vos besoins et vous proposer une solution adaptée.
-            </p>
-            <div class="p-4 bg-surface-container-lowest/5 rounded border border-surface-container-lowest/15 font-label-mono text-label-mono text-primary-fixed-dim leading-relaxed">
-              TG2D — Construction Tous Corps d’État | Résidentiel | Commercial | Industriel | Logistique • Casablanca • Grand Casablanca • Maroc
-            </div>
-            <div class="flex flex-wrap items-center gap-4 pt-4">
-              <a class="h-12 px-7 inline-flex items-center justify-center bg-primary-container text-on-primary-container font-label-md text-label-md tracking-wider uppercase rounded font-bold transition-all duration-200 hover:bg-primary hover:text-on-primary shadow-sm" href="contact.html">
-                Demander un devis
-              </a>
-              <a class="h-12 px-6 inline-flex items-center gap-2 bg-surface-container-lowest/10 text-surface-container-lowest hover:bg-surface-container-lowest/20 font-body-md text-body-md rounded transition-colors duration-200" href="tel:+212618392328">
-                <span class="material-symbols-outlined text-primary-container text-[20px]">call</span>
-                <span>+212 618-392328</span>
-              </a>
-              <a class="h-12 px-6 inline-flex items-center gap-2 bg-transparent text-tertiary-fixed-dim hover:text-surface-container-lowest font-body-md text-body-md rounded transition-colors duration-200" href="mailto:contact@tg2d.ma">
-                <span class="material-symbols-outlined text-primary-container text-[20px]">mail</span>
-                <span>contact@tg2d.ma</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-    </div>
+          <div class="tg-field"><label for="d-besoin">Type de travaux</label><select class="tg-in" id="d-besoin" name="besoin"><option value="tce">Construction tous corps d'état</option><option value="gros-oeuvre">Gros œuvre et structure</option><option value="second-oeuvre">Second œuvre et finitions</option><option value="commercial">Commerce ou showroom</option><option value="industriel">Industrie ou logistique</option><option value="renovation">Rénovation</option></select></div>
+          <div class="tg-field"><label for="d-msg">Votre projet</label><textarea class="tg-in" id="d-msg" name="message" placeholder="Ville, surface, délai souhaité" required></textarea></div>
+          <p class="tg-msg" role="status" hidden></p>
+          <button class="tg-btn tg-btn--ink" type="submit">Demander un devis</button>
+          <small>TG2D utilise ces informations pour étudier votre projet et vous répondre. Vous pouvez y accéder, les faire corriger ou vous opposer à leur utilisation. <a href="confidentialite.html">Politique de confidentialité</a></small>
+        </form>
+      </div>
+    </section>
   </main>
-
-  <!-- 13. FOOTER -->
-  <footer class="w-full bg-inverse-surface text-inverse-on-surface border-t border-surface-container-highest/20">
-    <div class="max-w-7xl mx-auto px-6 lg:px-12 pt-16 pb-12">
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
-        <!-- Col 1: Brand -->
-        <div class="flex flex-col gap-5">
-          <a href="index.html" class="inline-block mb-5" aria-label="TG2D Accueil">
-            <img alt="TG2D Maroc" class="h-11 w-auto" style="height: 44px; width: auto;" src="assets/images/tg2d-logo.png" decoding="async" />
-          </a>
-          <p class="font-body-md text-body-md text-tertiary-fixed-dim max-w-sm">
-            TG2D — Travaux Généraux de Développement Durable est une entreprise marocaine spécialisée dans la construction tous corps d’état, au service de projets résidentiels, commerciaux, industriels et logistiques.
-          </p>
-          <div class="flex items-center gap-2 pt-2">
-            <span class="w-2 h-2 rounded-full bg-primary-container"></span>
-            <span class="font-label-mono text-label-mono uppercase tracking-widest text-primary-fixed-dim">Construction Tous Corps d'État</span>
-          </div>
-        </div>
-
-        <!-- Col 2: Navigation -->
-        <div class="flex flex-col gap-4">
-          <h4 class="font-headline-sm text-headline-sm text-surface-container-lowest border-l-2 border-primary-container pl-3 font-semibold">Navigation</h4>
-          <nav class="flex flex-col gap-2.5">
-            <a class="text-primary-fixed-dim font-semibold" href="index.html">Accueil</a>
-            <a class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-surface-container-lowest transition-colors" href="a-propos.html">À propos</a>
-            <a class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-surface-container-lowest transition-colors" href="expertises.html">Nos expertises</a>
-            <a class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-surface-container-lowest transition-colors" href="projets.html">Nos réalisations</a>
-            <a class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-surface-container-lowest transition-colors" href="carrieres.html">Carrières</a>
-            <a class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-surface-container-lowest transition-colors" href="contact.html">Contact</a>
-          </nav>
-        </div>
-
-        <!-- Col 3: Expertises -->
-        <div class="flex flex-col gap-4">
-          <h4 class="font-headline-sm text-headline-sm text-surface-container-lowest border-l-2 border-primary-container pl-3 font-semibold">Nos expertises</h4>
-          <ul class="flex flex-col gap-2.5">
-            <li>
-              <a href="service-construction-tous-corps-detat.html" class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-surface-container-lowest transition-colors flex items-center gap-2">
-                <span class="w-1 h-1 bg-primary-container rounded-full"></span>Construction TCE
-              </a>
-            </li>
-            <li>
-              <a href="service-gros-oeuvre-structure.html" class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-surface-container-lowest transition-colors flex items-center gap-2">
-                <span class="w-1 h-1 bg-primary-container rounded-full"></span>Gros œuvre &amp; Structure
-              </a>
-            </li>
-            <li>
-              <a href="service-second-oeuvre-finitions.html" class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-surface-container-lowest transition-colors flex items-center gap-2">
-                <span class="w-1 h-1 bg-primary-container rounded-full"></span>Second œuvre &amp; Finitions
-              </a>
-            </li>
-            <li>
-              <a href="service-projets-commerciaux-retail.html" class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-surface-container-lowest transition-colors flex items-center gap-2">
-                <span class="w-1 h-1 bg-primary-container rounded-full"></span>Projets commerciaux &amp; Retail
-              </a>
-            </li>
-            <li>
-              <a href="service-projets-industriels-logistiques.html" class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-surface-container-lowest transition-colors flex items-center gap-2">
-                <span class="w-1 h-1 bg-primary-container rounded-full"></span>Projets industriels &amp; Logistiques
-              </a>
-            </li>
-            <li>
-              <a href="service-renovation-rehabilitation.html" class="font-body-sm text-body-sm text-tertiary-fixed-dim hover:text-surface-container-lowest transition-colors flex items-center gap-2">
-                <span class="w-1 h-1 bg-primary-container rounded-full"></span>Rénovation &amp; Réhabilitation
-              </a>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Col 4: Contact -->
-        <div class="flex flex-col gap-4">
-          <h4 class="font-headline-sm text-headline-sm text-surface-container-lowest border-l-2 border-primary-container pl-3 font-semibold">Contact</h4>
-          <div class="flex flex-col gap-3 font-body-sm text-body-sm text-tertiary-fixed-dim">
-            <div class="flex items-start gap-2.5">
-              <span class="material-symbols-outlined text-[18px] text-primary-container mt-0.5">location_on</span>
-              <span>57 Rue Abou Alaazahar, Quartier des Hôpitaux, 20100 Casablanca, Maroc</span>
-            </div>
-            <div class="flex items-center gap-2.5">
-              <span class="material-symbols-outlined text-[18px] text-primary-container">call</span>
-              <a class="hover:text-primary-fixed-dim transition-colors" href="tel:+212618392328">+212 618-392328</a>
-            </div>
-            <div class="flex items-center gap-2.5">
-              <span class="material-symbols-outlined text-[18px] text-primary-container">mail</span>
-              <a class="hover:text-primary-fixed-dim transition-colors" href="mailto:contact@tg2d.ma">contact@tg2d.ma</a>
-            </div>
-            <div class="flex items-center gap-2.5">
-              <span class="material-symbols-outlined text-[18px] text-primary-container">schedule</span>
-              <span>Lun - Sam : 08h00 - 19h00</span>
-            </div>
-          </div>
-        </div>
+  
+<footer class="tg-foot">
+    <div class="tg-wrap tg-foot__in">
+      <div class="tg-foot__cols">
+        <div><a href="index.html" aria-label="TG2D, accueil"><img src="assets/images/web/tg2d-logo-480.webp" alt="TG2D" width="480" height="150" loading="lazy" /></a><p>TG2D, Travaux Généraux de Développement Durable. Entreprise marocaine de construction tous corps d'état.</p></div>
+        <div><h2>TG2D</h2><ul><li><a href="a-propos.html">À propos</a></li><li><a href="projets.html">Réalisations</a></li><li><a href="journal.html">Journal</a></li><li><a href="carrieres.html">Carrières</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div><h2>Expertises</h2><ul><li><a href="service-construction-tous-corps-detat.html">Tous corps d'état</a></li><li><a href="service-gros-oeuvre-structure.html">Gros œuvre et structure</a></li><li><a href="service-second-oeuvre-finitions.html">Second œuvre et finitions</a></li><li><a href="service-projets-commerciaux-retail.html">Commerces et retail</a></li><li><a href="service-projets-industriels-logistiques.html">Industrie et logistique</a></li><li><a href="service-renovation-rehabilitation.html">Rénovation et réhabilitation</a></li></ul></div>
+        <div><h2>Nous joindre</h2><ul><li><a href="tel:+212618392328">+212 618-392328</a></li><li><a href="mailto:contact@tg2d.ma">contact@tg2d.ma</a></li><li>57 Rue Abou Alaazahar, Quartier des Hôpitaux, 20100 Casablanca</li><li>Lundi au samedi, 8 h à 19 h</li></ul></div>
       </div>
-
-      <!-- Copyright -->
-      <div class="mt-16 pt-8 border-t border-surface-container-highest/20 flex flex-col md:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-tertiary-fixed-dim">
-        <div class="flex items-center gap-6">
-          <a class="hover:text-surface-container-lowest transition-colors" href="contact.html">Mentions légales</a>
-          <a class="hover:text-surface-container-lowest transition-colors" href="contact.html">Confidentialité</a>
-        </div>
-        <p>© 2026 TG2D — Travaux Généraux de Développement Durable. Tous droits réservés.</p>
-      </div>
+      <div class="tg-foot__end"><span>© 2026 TG2D. Tous droits réservés.</span><span class="tg-foot__legal"><a href="confidentialite.html">Confidentialité</a></span><span>Des fondations solides pour un avenir meilleur.</span></div>
     </div>
   </footer>
-
-  <!-- Drawer Toggle Logic -->
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const burger = document.getElementById('navBurger');
-      const close = document.getElementById('mobClose');
-      const drawer = document.getElementById('mobileDrawer');
-      const panel = document.getElementById('mobileDrawerPanel');
-
-      function openMenu() {
-        if (!drawer || !panel) return;
-        drawer.classList.remove('opacity-0', 'pointer-events-none');
-        drawer.classList.add('opacity-100', 'pointer-events-auto');
-        panel.classList.remove('translate-x-full');
-        panel.classList.add('translate-x-0');
-        document.body.style.overflow = 'hidden';
-      }
-
-      function closeMenu() {
-        if (!drawer || !panel) return;
-        drawer.classList.add('opacity-0', 'pointer-events-none');
-        drawer.classList.remove('opacity-100', 'pointer-events-auto');
-        panel.classList.add('translate-x-full');
-        panel.classList.remove('translate-x-0');
-        document.body.style.overflow = '';
-      }
-
-      if (burger) burger.addEventListener('click', openMenu);
-      if (close) close.addEventListener('click', closeMenu);
-      if (drawer) {
-        drawer.addEventListener('click', (e) => {
-          if (e.target === drawer) closeMenu();
-        });
-        drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
-      }
-
-      // =========================================================================
-      // 1. COMPARATEUR AVANT / APRÈS (SLIDER INTERACTIF)
-      // =========================================================================
-      const baContainer = document.getElementById('baSliderContainer');
-      const baBeforeWrapper = document.getElementById('baBeforeWrapper');
-      const baBeforeImg = document.getElementById('baBeforeImg');
-      const baHandle = document.getElementById('baHandle');
-
-      if (baContainer && baBeforeWrapper && baHandle) {
-        let isSliding = false;
-
-        function updateSlider(x) {
-          const rect = baContainer.getBoundingClientRect();
-          let pos = (x - rect.left) / rect.width;
-          if (pos < 0.05) pos = 0.05;
-          if (pos > 0.95) pos = 0.95;
-          const pct = pos * 100;
-          baBeforeWrapper.style.width = pct + '%';
-          baHandle.style.left = pct + '%';
-          if (baBeforeImg) {
-            baBeforeImg.style.width = rect.width + 'px';
-            baBeforeImg.style.maxWidth = 'none';
-          }
-        }
-
-        function resizeBeforeImg() {
-          if (baBeforeImg && baContainer) {
-            baBeforeImg.style.width = baContainer.offsetWidth + 'px';
-            baBeforeImg.style.maxWidth = 'none';
-          }
-        }
-        window.addEventListener('resize', resizeBeforeImg);
-        resizeBeforeImg();
-
-        baContainer.addEventListener('mousedown', (e) => {
-          isSliding = true;
-          updateSlider(e.clientX);
-        });
-        window.addEventListener('mouseup', () => { isSliding = false; });
-        window.addEventListener('mousemove', (e) => {
-          if (!isSliding) return;
-          updateSlider(e.clientX);
-        });
-
-        baContainer.addEventListener('touchstart', (e) => {
-          isSliding = true;
-          if (e.touches && e.touches[0]) updateSlider(e.touches[0].clientX);
-        }, { passive: true });
-        window.addEventListener('touchend', () => { isSliding = false; });
-        window.addEventListener('touchmove', (e) => {
-          if (!isSliding) return;
-          if (e.touches && e.touches[0]) updateSlider(e.touches[0].clientX);
-        }, { passive: true });
-      }
-
-      // =========================================================================
-      // 2. SIMULATEUR DE DEVIS BTP & AVANT-MÉTRÉ
-      // =========================================================================
-      const simTypeBtns = document.querySelectorAll('.sim-type-btn');
-      const simSurfaceRange = document.getElementById('simSurfaceRange');
-      const simSurfaceInput = document.getElementById('simSurfaceInput');
-      const simPrestBtns = document.querySelectorAll('.sim-prest-btn');
-      const simRegionSelect = document.getElementById('simRegion');
-      const simPresetBtns = document.querySelectorAll('.sim-preset-btn');
-
-      const simPriceOutput = document.getElementById('simPriceOutput');
-      const simDelaiOutput = document.getElementById('simDelaiOutput');
-      const simSubmitDossierBtn = document.getElementById('simSubmitDossierBtn');
-      const simWhatsappBtn = document.getElementById('simWhatsappBtn');
-
-      let currentSimType = 'villa';
-      let currentSimPrest = 'tce';
-
-      const simBenchmarks = {
-        villa: { name: 'Villa Haut Standing', min: 4600, max: 6800, baseDelai: 8, besoin: 'tce' },
-        immeuble: { name: 'Immeuble & Résidentiel R+', min: 3600, max: 5200, baseDelai: 12, besoin: 'gros-oeuvre' },
-        industriel: { name: 'Entrepôt & Logistique', min: 2700, max: 4100, baseDelai: 7, besoin: 'industriel' },
-        commercial: { name: 'Showroom Commercial & Retail', min: 3200, max: 4800, baseDelai: 6, besoin: 'commercial' },
-        renovation: { name: 'Rénovation Lourde & Réhabilitation', min: 2200, max: 3900, baseDelai: 5, besoin: 'renovation' }
-      };
-
-      const prestCoeffs = {
-        tce: { name: "Tous Corps d'État Clé en Main", coef: 1.0 },
-        go: { name: "Gros Œuvre & Structure Seul", coef: 0.50 },
-        so: { name: "Second Œuvre & Finitions", coef: 0.55 }
-      };
-
-      const regionCoeffs = {
-        casa: { name: "Grand Casablanca", coef: 1.0 },
-        rabat: { name: "Rabat - Salé - Kénitra", coef: 1.02 },
-        tanger: { name: "Tanger Med / Nord", coef: 1.05 },
-        marrakech: { name: "Marrakech & Régions Sud", coef: 1.05 },
-        autre: { name: "Autre région du Maroc", coef: 1.08 }
-      };
-
-      function formatMAD(n) {
-        return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ");
-      }
-
-      function calculateSim() {
-        if (!simPriceOutput || !simSurfaceInput) return;
-        const surface = parseInt(simSurfaceInput.value, 10) || 650;
-        const typeConfig = simBenchmarks[currentSimType] || simBenchmarks.villa;
-        const prestConfig = prestCoeffs[currentSimPrest] || prestCoeffs.tce;
-        const regKey = simRegionSelect ? simRegionSelect.value : 'casa';
-        const regConfig = regionCoeffs[regKey] || regionCoeffs.casa;
-
-        const minTotal = surface * typeConfig.min * prestConfig.coef * regConfig.coef;
-        const maxTotal = surface * typeConfig.max * prestConfig.coef * regConfig.coef;
-
-        simPriceOutput.textContent = `${formatMAD(minTotal)} — ${formatMAD(maxTotal)} MAD`;
-
-        let delaiMonths = typeConfig.baseDelai;
-        if (surface > 5000) delaiMonths = Math.round(delaiMonths * 1.5);
-        else if (surface > 2000) delaiMonths = Math.round(delaiMonths * 1.25);
-        else if (surface < 300) delaiMonths = Math.max(4, Math.round(delaiMonths * 0.75));
-
-        if (currentSimPrest !== 'tce') delaiMonths = Math.max(3, Math.round(delaiMonths * 0.65));
-        if (simDelaiOutput) {
-          simDelaiOutput.textContent = `${Math.max(2, delaiMonths - 1)} à ${delaiMonths + 2} mois`;
-        }
-
-        const summaryMsg = `Demande d'étude préliminaire générée depuis le simulateur TG2D :\n- Typologie : ${typeConfig.name}\n- Superficie : ${surface} m²\n- Localisation : ${regConfig.name}\n- Périmètre : ${prestConfig.name}\n- Estimation indicative : ${formatMAD(minTotal)} à ${formatMAD(maxTotal)} MAD HT`;
-
-        if (simSubmitDossierBtn) {
-          simSubmitDossierBtn.href = `contact.html?besoin=${encodeURIComponent(typeConfig.besoin)}&msg=${encodeURIComponent(summaryMsg)}`;
-        }
-        if (simWhatsappBtn) {
-          simWhatsappBtn.href = `https://wa.me/212618392328?text=${encodeURIComponent('Bonjour TG2D,\n' + summaryMsg)}`;
-        }
-      }
-
-      simTypeBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-          simTypeBtns.forEach(b => {
-            b.classList.remove('border-primary', 'bg-primary-container/10');
-            b.classList.add('border-surface-container-high');
-            const icon = b.querySelector('.material-symbols-outlined');
-            if (icon) { icon.classList.remove('text-primary'); icon.classList.add('text-secondary'); }
-          });
-          btn.classList.add('border-primary', 'bg-primary-container/10');
-          btn.classList.remove('border-surface-container-high');
-          const actIcon = btn.querySelector('.material-symbols-outlined');
-          if (actIcon) { actIcon.classList.add('text-primary'); actIcon.classList.remove('text-secondary'); }
-          currentSimType = btn.getAttribute('data-type');
-          calculateSim();
-        });
-      });
-
-      simPrestBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-          simPrestBtns.forEach(b => {
-            b.classList.remove('border-primary', 'bg-primary-container/10');
-            b.classList.add('border-surface-container-high');
-          });
-          btn.classList.add('border-primary', 'bg-primary-container/10');
-          btn.classList.remove('border-surface-container-high');
-          currentSimPrest = btn.getAttribute('data-prest');
-          calculateSim();
-        });
-      });
-
-      if (simSurfaceRange && simSurfaceInput) {
-        simSurfaceRange.addEventListener('input', () => {
-          simSurfaceInput.value = simSurfaceRange.value;
-          calculateSim();
-        });
-        simSurfaceInput.addEventListener('input', () => {
-          simSurfaceRange.value = simSurfaceInput.value;
-          calculateSim();
-        });
-      }
-
-      simPresetBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-          const v = btn.getAttribute('data-val');
-          if (simSurfaceRange && simSurfaceInput) {
-            simSurfaceRange.value = v;
-            simSurfaceInput.value = v;
-            calculateSim();
-          }
-        });
-      });
-
-      if (simRegionSelect) {
-        simRegionSelect.addEventListener('change', calculateSim);
-      }
-
-      calculateSim();
-
-      // =========================================================================
-      // 3. CARTE INTERACTIVE DES CHANTIERS AU MAROC
-      // =========================================================================
-      const cityData = {
-        casa: {
-          regionTag: "Pôle Économique Métropolitain",
-          zipTag: "Grand Casablanca",
-          name: "Grand Casablanca & Siège",
-          desc: "Cœur névralgique des opérations de TG2D. Conduite continue de chantiers résidentiels haut standing, réhabilitation de plateaux d'affaires et pilotage des équipes d'ingénierie centrale.",
-          projects: [
-            { name: "Villas Haut Standing", lot: "TCE Clé en main" },
-            { name: "Réhabilitation Sièges Sociaux", lot: "Rénovation Lourde" }
-          ]
-        },
-        darbouazza: {
-          regionTag: "Pôle Commercial & Résidentiel",
-          zipTag: "Province de Nouaceur",
-          name: "Dar Bouazza",
-          desc: "Réalisation emblématique du showroom commercial BRICOMA (bâtiment ERP) et travaux d'infrastructure, terrassement et second œuvre haut standing.",
-          projects: [
-            { name: "Showroom Commercial BRICOMA", lot: "Travaux Tous Corps d'État" },
-            { name: "Terrassements & VRD", lot: "Génie Civil" }
-          ]
-        },
-        bouskoura: {
-          regionTag: "Zone Industrielle & Logistique",
-          zipTag: "Pôle Industriel CFC",
-          name: "Bouskoura",
-          desc: "Construction et livraison d'un centre logistique majeur avec dalles industrielles haute résistance, charpentes grande portée et voiries lourdes.",
-          projects: [
-            { name: "Centre Logistique & Entrepôt", lot: "Génie Civil & Dalles" },
-            { name: "Bâtiments d'Exploitation", lot: "TCE Clé en Main" }
-          ]
-        },
-        tanger: {
-          regionTag: "Pôle Industriel & Portuaire",
-          zipTag: "Région Tanger-Tétouan-Al Hoceïma",
-          name: "Tanger Med & Zone Franche",
-          desc: "Capacité d'intervention rapide pour des bâtiments industriels, hangars sous douane et extensions logistiques conformes aux standards internationaux.",
-          projects: [
-            { name: "Plateformes Industrielles", lot: "Gros Œuvre & Charpente" },
-            { name: "Hangars Logistiques", lot: "Clôtures & VRD" }
-          ]
-        },
-        rabat: {
-          regionTag: "Capitale Administrative & Institutionnelle",
-          zipTag: "Région Rabat-Salé-Kénitra",
-          name: "Rabat - Salé - Kénitra",
-          desc: "Déploiement pour projets institutionnels, marchés tertiaires, aménagement d'espaces de travail et conformité aux normes parasismiques RPS2011.",
-          projects: [
-            { name: "Bâtiments Administratifs", lot: "Second Œuvre & Fluides" },
-            { name: "Ouvrages Tertiaires", lot: "TCE" }
-          ]
-        }
-      };
-
-      const mapNodes = document.querySelectorAll('.map-node');
-      const mapPills = document.querySelectorAll('.map-city-pill');
-      const cityRegionTag = document.getElementById('cityRegionTag');
-      const cityZipTag = document.getElementById('cityZipTag');
-      const cityName = document.getElementById('cityName');
-      const cityDesc = document.getElementById('cityDesc');
-      const cityKeyProjects = document.getElementById('cityKeyProjects');
-
-      function setCity(c) {
-        const data = cityData[c];
-        if (!data) return;
-
-        mapPills.forEach(p => {
-          if (p.getAttribute('data-city') === c) {
-            p.className = 'map-city-pill px-3 py-1.5 rounded-full text-xs font-semibold bg-inverse-surface text-surface-container-lowest transition-all';
-          } else {
-            p.className = 'map-city-pill px-3 py-1.5 rounded-full text-xs font-semibold bg-surface-container hover:bg-surface-container-high text-on-surface transition-all';
-          }
-        });
-
-        mapNodes.forEach(node => {
-          if (node.getAttribute('data-city') === c) {
-            node.style.opacity = '1';
-            node.style.transform = node.getAttribute('transform') + ' scale(1.15)';
-          } else {
-            node.style.opacity = '0.65';
-            node.style.transform = node.getAttribute('transform');
-          }
-        });
-
-        if (cityRegionTag) cityRegionTag.textContent = data.regionTag;
-        if (cityZipTag) cityZipTag.textContent = data.zipTag;
-        if (cityName) cityName.textContent = data.name;
-        if (cityDesc) cityDesc.textContent = data.desc;
-        if (cityKeyProjects) {
-          cityKeyProjects.innerHTML = data.projects.map(p => `
-            <div class="p-3 rounded bg-surface border border-surface-container-high flex items-center justify-between text-xs">
-              <span class="font-semibold text-on-surface">${p.name}</span>
-              <span class="font-label-mono text-primary font-bold">${p.lot}</span>
-            </div>
-          `).join('');
-        }
-      }
-
-      mapPills.forEach(pill => {
-        pill.addEventListener('click', () => setCity(pill.getAttribute('data-city')));
-      });
-      mapNodes.forEach(node => {
-        node.addEventListener('click', () => setCity(node.getAttribute('data-city')));
-      });
-
-      // =========================================================================
-      // 4. FLOATING WHATSAPP QUICK ACTION FAB
-      // =========================================================================
-      const fabBtn = document.getElementById('fabWhatsAppBtn');
-      const fabMenu = document.getElementById('fabWhatsAppMenu');
-      const fabCloseBtn = document.getElementById('fabCloseBtn');
-
-      if (fabBtn && fabMenu) {
-        function toggleFab() {
-          const isHidden = fabMenu.classList.contains('hidden');
-          if (isHidden) {
-            fabMenu.classList.remove('hidden');
-            requestAnimationFrame(() => {
-              fabMenu.classList.remove('opacity-0', 'translate-y-4', 'scale-95');
-              fabMenu.classList.add('opacity-100', 'translate-y-0', 'scale-100');
-            });
-          } else {
-            fabMenu.classList.remove('opacity-100', 'translate-y-0', 'scale-100');
-            fabMenu.classList.add('opacity-0', 'translate-y-4', 'scale-95');
-            setTimeout(() => fabMenu.classList.add('hidden'), 250);
-          }
-        }
-
-        fabBtn.addEventListener('click', (e) => {
-          e.stopPropagation();
-          toggleFab();
-        });
-
-        if (fabCloseBtn) {
-          fabCloseBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            toggleFab();
-          });
-        }
-
-        document.addEventListener('click', (e) => {
-          if (!fabMenu.classList.contains('hidden') && !fabMenu.contains(e.target) && !fabBtn.contains(e.target)) {
-            fabMenu.classList.remove('opacity-100', 'translate-y-0', 'scale-100');
-            fabMenu.classList.add('opacity-0', 'translate-y-4', 'scale-95');
-            setTimeout(() => fabMenu.classList.add('hidden'), 250);
-          }
-        });
-      }
-    });
-  </script>
-
-  <!-- Floating WhatsApp Quick Action FAB Element -->
-  <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end pointer-events-none" id="fabWhatsAppWrapper">
-    <!-- Popover Menu -->
-    <div id="fabWhatsAppMenu" class="pointer-events-auto opacity-0 translate-y-4 scale-95 transition-all duration-300 ease-out origin-bottom-right mb-3 w-[290px] sm:w-[320px] bg-surface-container-lowest rounded-2xl shadow-2xl border border-surface-container-high p-4 text-on-surface hidden">
-      <div class="flex items-center justify-between pb-3 border-b border-surface-container-high">
-        <div class="flex items-center gap-2.5">
-          <div class="w-8 h-8 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600 font-bold">
-            <span class="material-symbols-outlined text-[20px]">chat</span>
-          </div>
-          <div>
-            <div class="font-bold text-xs text-on-surface">Équipe Technique TG2D</div>
-            <div class="text-[10px] text-emerald-600 flex items-center gap-1 font-medium">
-              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
-              En ligne · Réponse sous 15 min
-            </div>
-          </div>
-        </div>
-        <button id="fabCloseBtn" class="p-1 rounded-full text-secondary hover:text-on-surface transition-colors" aria-label="Fermer le menu WhatsApp">
-          <span class="material-symbols-outlined text-[18px]">close</span>
-        </button>
-      </div>
-
-      <div class="space-y-2 py-3 text-xs">
-        <a href="https://wa.me/212618392328?text=Bonjour%20TG2D,%20je%20souhaite%20%C3%A9changer%20avec%20un%20ing%C3%A9nieur%20travaux%20concernant%20un%20projet." target="_blank" class="flex items-center gap-3 p-2.5 rounded-lg hover:bg-surface-container transition-colors group">
-          <span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform text-[20px]">engineering</span>
-          <div class="flex-1">
-            <div class="font-semibold text-on-surface">Parler à un ingénieur travaux</div>
-            <div class="text-[10px] text-on-surface-variant">Conseil technique direct</div>
-          </div>
-        </a>
-
-        <a href="https://wa.me/212618392328?text=Bonjour%20TG2D,%20j'ai%20des%20plans%20(PDF/DWG)%20%C3%A0%20vous%20transmettre%20pour%20un%20chiffrage." target="_blank" class="flex items-center gap-3 p-2.5 rounded-lg hover:bg-surface-container transition-colors group">
-          <span class="material-symbols-outlined text-emerald-600 group-hover:scale-110 transition-transform text-[20px]">upload_file</span>
-          <div class="flex-1">
-            <div class="font-semibold text-on-surface">Transmettre des plans (PDF/DWG)</div>
-            <div class="text-[10px] text-on-surface-variant">Chiffrage sur métré existant</div>
-          </div>
-        </a>
-
-        <a href="#simulateur" class="flex items-center gap-3 p-2.5 rounded-lg hover:bg-surface-container transition-colors group" onclick="const m=document.getElementById('fabWhatsAppMenu');if(m)m.classList.add('hidden');">
-          <span class="material-symbols-outlined text-amber-500 group-hover:scale-110 transition-transform text-[20px]">calculate</span>
-          <div class="flex-1">
-            <div class="font-semibold text-on-surface">Simulateur de Devis en ligne</div>
-            <div class="text-[10px] text-on-surface-variant">Estimation immédiate en MAD</div>
-          </div>
-        </a>
-
-        <a href="tel:+212618392328" class="flex items-center gap-3 p-2.5 rounded-lg hover:bg-surface-container transition-colors group border-t border-surface-container-high pt-2">
-          <span class="material-symbols-outlined text-secondary group-hover:scale-110 transition-transform text-[20px]">call</span>
-          <div class="flex-1">
-            <div class="font-semibold text-on-surface">Appeler la Direction</div>
-            <div class="text-[10px] text-on-surface-variant">+212 618-392328</div>
-          </div>
-        </a>
-      </div>
-    </div>
-
-    <!-- FAB Trigger Button -->
-    <button id="fabWhatsAppBtn" class="pointer-events-auto p-3.5 sm:p-4 rounded-full bg-[#006878] hover:bg-[#00525f] text-surface-container-lowest shadow-[0_8px_24px_rgba(0,104,120,0.45)] hover:scale-105 active:scale-95 transition-all flex items-center justify-center relative group" aria-label="Contacter TG2D sur WhatsApp">
-      <span class="absolute -top-1 -right-1 flex h-3.5 w-3.5">
-        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-        <span class="relative inline-flex rounded-full h-3.5 w-3.5 bg-emerald-500 border-2 border-white"></span>
-      </span>
-      <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
-        <path d="M12.031 2C6.495 2 2 6.495 2 12.031c0 1.988.583 3.864 1.688 5.46L2 22l4.673-1.636a10.007 10.007 0 0 0 5.358 1.667h.005c5.536 0 10.031-4.495 10.031-10.031 0-2.68-1.043-5.2-2.936-7.094A9.972 9.972 0 0 0 12.031 2zm5.882 14.283c-.244.686-1.42 1.31-1.956 1.392-.515.08-1.18.115-1.91-.12a15.82 15.82 0 0 1-5.385-3.327 12.72 12.72 0 0 1-2.482-3.666c-.305-.59-.033-1.077.202-1.392.208-.278.472-.654.708-.942.235-.29.313-.494.47-.818.156-.328.078-.616-.04-.852-.117-.235-1.056-2.545-1.447-3.486-.381-.918-.771-.794-1.057-.808l-.9-.015c-.313 0-.82.117-1.25.586-.43.47-1.64 1.603-1.64 3.91 0 2.308 1.68 4.536 1.914 4.85.234.313 3.308 5.05 8.016 7.086 1.12.484 1.994.773 2.676.99.782.248 1.493.213 2.055.13.627-.094 1.928-.788 2.2-1.547.273-.76.273-1.41.192-1.547-.08-.137-.294-.216-.62-.379z"/>
-      </svg>
-    </button>
-  </div>
-    });
-  </script>
+  <nav class="tg-bar" aria-label="Contact rapide"><a href="tel:+212618392328">Appeler</a><a href="https://wa.me/212618392328" target="_blank" rel="noopener">WhatsApp</a><a class="go" href="contact.html#contactForm">Demander un devis</a></nav>
+  <script src="brand.js?v=20261226" defer></script>
 </body>
 </html>

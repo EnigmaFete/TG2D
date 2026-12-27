@@ -68,11 +68,11 @@ return [
     // -------------------------------------------------------------
     'admin' => [
         'username' => 'admin',
-        // Mot de passe initial (peut être modifié ici à tout moment)
-        'password' => 'tg2d2026',
-        
-        // Clé secrète pour signature des sessions
-        'session_secret' => 'tg2d_maroc_secret_key_luxury_btp_2026',
+        // Le mot de passe n'est JAMAIS écrit ici : ce fichier fait partie du code du projet.
+        // Il est lu dans un fichier texte hors du dossier public, à côté de public_html.
+        'password_file' => (strpos(__DIR__, '/public_html/') !== false
+            ? strstr(__DIR__, '/public_html/', true)
+            : dirname(dirname(__DIR__))) . '/tg2d-admin-password.txt',
         'session_lifetime' => 86400 * 7 // 7 jours
     ],
 

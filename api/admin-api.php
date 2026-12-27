@@ -32,6 +32,34 @@ $action = (isset($_GET['action']) ? $_GET['action'] : (isset($_POST['action']) ?
 
 $config = tg2d_get_config();
 
+/**
+ * Lit le mot de passe admin dans le fichier privé, hors du dossier public.
+ * Renvoie null si le fichier manque ou si le mot de passe fait moins de
+ * 12 caractères : la connexion est alors refusée.
+ */
+function tg2d_admin_password($config) {
+    $file = $config['admin']['password_file'];
+    $raw = is_readable($file) ? file_get_contents($file) : false;
+    if ($raw === false) {
+        return null;
+    }
+    // Certains éditeurs ajoutent une marque invisible (BOM) en début de fichier.
+    $pass = trim(preg_replace('/^\xEF\xBB\xBF/', '', $raw));
+    return strlen($pass) >= 12 ? $pass : null;
+}
+
+/**
+ * Une session ne vaut que pour le mot de passe actuel :
+ * le changer déconnecte toutes les sessions ouvertes.
+ */
+function tg2d_admin_is_auth($config) {
+    $pass = tg2d_admin_password($config);
+    return $pass !== null
+        && !empty($_SESSION['tg2d_admin_auth'])
+        && !empty($_SESSION['tg2d_admin_key'])
+        && hash_equals(hash('sha256', $pass), $_SESSION['tg2d_admin_key']);
+}
+
 // -------------------------------------------------------------
 // 1. AUTHENTIFICATION
 // -------------------------------------------------------------
@@ -40,10 +68,21 @@ if ($action === 'login') {
     $pass = trim(tg2d_val($_REQ['password'], ''));
 
     $adminUser = $config['admin']['username'];
-    $adminPass = $config['admin']['password'];
+    $adminPass = tg2d_admin_password($config);
 
-    if ($user === $adminUser && ($pass === $adminPass || password_verify($pass, $adminPass))) {
+    if ($adminPass === null) {
+        http_response_code(503);
+        echo json_encode([
+            'success' => false,
+            'error'   => 'Connexion désactivée : le fichier tg2d-admin-password.txt est absent ou son mot de passe fait moins de 12 caractères.'
+        ]);
+        exit;
+    }
+
+    if ($user === $adminUser && hash_equals($adminPass, $pass)) {
+        session_regenerate_id(true);
         $_SESSION['tg2d_admin_auth'] = true;
+        $_SESSION['tg2d_admin_key'] = hash('sha256', $adminPass);
         $_SESSION['tg2d_admin_user'] = $user;
         $_SESSION['tg2d_login_time'] = time();
 
@@ -75,7 +114,7 @@ if ($action === 'logout') {
 }
 
 if ($action === 'check_auth') {
-    $isAuth = !empty($_SESSION['tg2d_admin_auth']) && $_SESSION['tg2d_admin_auth'] === true;
+    $isAuth = tg2d_admin_is_auth($config);
     echo json_encode([
         'authenticated' => $isAuth,
         'user'          => $isAuth ? ((isset($_SESSION['tg2d_admin_user']) ? $_SESSION['tg2d_admin_user'] : 'admin')) : null
@@ -86,7 +125,7 @@ if ($action === 'check_auth') {
 // -------------------------------------------------------------
 // VÉRIFICATION DE LA SESSION ADMIN POUR TOUTES LES AUTRES ACTIONS
 // -------------------------------------------------------------
-if (empty($_SESSION['tg2d_admin_auth']) || $_SESSION['tg2d_admin_auth'] !== true) {
+if (!tg2d_admin_is_auth($config)) {
     http_response_code(401);
     echo json_encode(['success' => false, 'error' => 'Session expirée ou accès non autorisé. Veuillez vous reconnecter.']);
     exit;
