@@ -103,7 +103,7 @@
         const d = await r.json();
         if (!d.success) throw new Error(d.error);
         form.reset();
-        show(true, `Votre demande est enregistrée${d.reference ? ' sous la référence ' + d.reference : ''}. Un ingénieur vous répond sous 48 h ouvrées.`);
+        show(true, `Votre demande est enregistrée${d.reference ? ' sous la référence ' + d.reference : ''}. Un ingénieur l'étudie et vous répond.`);
       } catch (err) {
         const known = err instanceof Error && err.message && !(err instanceof TypeError) && !(err instanceof SyntaxError);
         show(false, known ? err.message : "L'envoi n'a pas abouti. Appelez-nous au +212 618-392328 ou écrivez à contact@tg2d.ma.");

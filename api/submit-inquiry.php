@@ -165,7 +165,7 @@ try {
         'inquiry_id' => $inquiryId,
         'reference'  => $reference,
         'email_sent' => (bool)$emailSent,
-        'message'    => 'Votre demande a été enregistrée avec succès. Notre équipe d\'ingénieurs vous contactera sous 24h ouvrées.'
+        'message'    => 'Votre demande a été enregistrée avec succès. Notre équipe d\'ingénieurs vous contactera.'
     ]);
 
 } catch (Exception $e) {
