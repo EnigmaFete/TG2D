@@ -39,13 +39,55 @@ $config = tg2d_get_config();
  */
 function tg2d_admin_password($config) {
     $file = $config['admin']['password_file'];
-    $raw = is_readable($file) ? file_get_contents($file) : false;
+    $raw = @is_readable($file) ? @file_get_contents($file) : false;
     if ($raw === false) {
         return null;
     }
     // Certains éditeurs ajoutent une marque invisible (BOM) en début de fichier.
     $pass = trim(preg_replace('/^\xEF\xBB\xBF/', '', $raw));
     return strlen($pass) >= 12 ? $pass : null;
+}
+
+/**
+ * TEMPORAIRE : dit pourquoi le mot de passe n'est pas utilisable.
+ * N'affiche ni le mot de passe, ni sa longueur, ni le chemin du serveur.
+ * À retirer une fois la connexion rétablie.
+ */
+function tg2d_admin_password_problem($config) {
+    $file = $config['admin']['password_file'];
+    $dir  = dirname($file);
+    $site = strpos(__DIR__, '/public_html/') !== false ? 'public_html' : basename(dirname(__DIR__));
+
+    if (!@file_exists($file)) {
+        $allowed = array_filter(explode(PATH_SEPARATOR, (string) ini_get('open_basedir')));
+        if ($allowed && !@is_dir($dir)) {
+            return "Cause B : le serveur interdit au site de lire les fichiers placés hors de « $site » (réglage open_basedir).";
+        }
+        $names = @scandir($dir);
+        if ($names === false) {
+            return "Cause A : fichier introuvable à côté de « $site » (le serveur ne permet pas de lister ce dossier).";
+        }
+        foreach ($names as $name) {
+            if (stripos($name, 'tg2d-admin') !== false || stripos($name, 'admin-password') !== false) {
+                return "Cause A : un fichier au nom proche existe à côté de « $site », mais son nom n'est pas exactement tg2d-admin-password.txt (majuscule, espace ou double .txt).";
+            }
+        }
+        return "Cause A : aucun fichier tg2d-admin-password.txt à côté de « $site ».";
+    }
+    if (!@is_file($file)) {
+        return 'Cause A : tg2d-admin-password.txt est un dossier, pas un fichier.';
+    }
+    if (!@is_readable($file)) {
+        return 'Cause C : le fichier existe, mais ses permissions empêchent le site de le lire.';
+    }
+    $raw = @file_get_contents($file);
+    if ($raw === false) {
+        return "Cause C : le fichier existe, mais sa lecture échoue.";
+    }
+    if (trim(preg_replace('/^\xEF\xBB\xBF/', '', $raw)) === '') {
+        return 'Cause D : le fichier est bien trouvé, mais il est vide.';
+    }
+    return 'Cause D : le fichier est bien trouvé, mais son mot de passe fait moins de 12 caractères.';
 }
 
 /**
@@ -74,7 +116,7 @@ if ($action === 'login') {
         http_response_code(503);
         echo json_encode([
             'success' => false,
-            'error'   => 'Connexion désactivée : le fichier tg2d-admin-password.txt est absent ou son mot de passe fait moins de 12 caractères.'
+            'error'   => 'Connexion désactivée. ' . tg2d_admin_password_problem($config)
         ]);
         exit;
     }
