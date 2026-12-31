@@ -63,8 +63,6 @@ body.tg { margin: 0; background: var(--paper); color: var(--ink); font-family: v
 .tg-nav a:hover { color: var(--cyan-deep); }
 .tg-nav a[aria-current="page"] { border-bottom-color: var(--cyan); }
 .tg-head__cta { display: flex; align-items: center; gap: 20px; }
-.tg-tel { color: var(--ink); font-weight: 700; text-decoration: none; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.tg-tel:hover { color: var(--cyan-deep); }
 .tg-head .tg-btn { min-height: 48px; padding-inline: 20px; }
 .tg-burger { display: none; width: 48px; height: 48px; padding: 0; border: 2px solid var(--ink); border-radius: var(--r); background: #fff; color: var(--ink); cursor: pointer; place-items: center; }
 .tg-burger svg { width: 22px; height: 22px; }
@@ -363,7 +361,6 @@ textarea.tg-in { min-height: 112px; resize: vertical; }
 /* ==========================================================================
    Adaptation aux écrans
    ========================================================================== */
-@media (max-width: 1180px) { .tg-tel { display: none; } }
 @media (max-width: 1020px) {
   .tg-nav { display: none; }
   .tg-head .tg-burger { display: grid; }
