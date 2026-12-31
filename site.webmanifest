@@ -2,7 +2,7 @@
   "name": "TG2D — Entreprise Générale BTP Maroc",
   "short_name": "TG2D BTP",
   "description": "Entreprise marocaine de construction tous corps d'état, génie civil, industriel et logistique.",
-  "start_url": "/index.html",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait-primary",

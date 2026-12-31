@@ -4,6 +4,13 @@
 
 RewriteEngine On
 
+# 0. Une seule adresse officielle : https://tg2d.ma (sans www)
+RewriteCond %{HTTP_HOST} ^www\.tg2d\.ma(:[0-9]+)?$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteRule ^ https://tg2d.ma%{REQUEST_URI} [L,R=301]
+
 # 1. Force HTTPS
 RewriteCond %{HTTPS} !=on
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
@@ -11,6 +18,11 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 # 1a. Redirect removed matériel/flotte pages to expertises
 RewriteRule ^flotte(\.html)?$ /expertises.html [R=301,L]
 RewriteRule ^machine-.*$ /expertises.html [R=301,L]
+
+# 1a-bis. Adresses en double : accueil et réalisations
+RewriteCond %{THE_REQUEST} ^(GET|HEAD)\s/index\.html[\s?]
+RewriteRule ^index\.html$ https://tg2d.ma/ [R=301,L]
+RewriteRule ^realisations(\.html)?$ https://tg2d.ma/projets.html [R=301,L]
 
 # 1b. Clean URLs (serve .html without requiring the .html extension in the URL)
 RewriteCond %{REQUEST_FILENAME} !-d

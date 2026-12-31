@@ -215,7 +215,10 @@ textarea.tg-in { min-height: 112px; resize: vertical; }
 .tg-foot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .tg-foot a { color: #d5e4ea; text-decoration: none; }
 .tg-foot a:hover { color: var(--cyan); text-decoration: underline; text-underline-offset: 4px; }
-.tg-foot__end { margin-top: 56px; padding-top: 24px; border-top: 1px solid rgb(255 255 255 / .18); display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; font-size: .92rem; }
+.tg-foot__zones { margin-top: 48px; display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.tg-foot__zones span { color: #fff; font-weight: 700; }
+.tg-foot__zones a + span { margin-left: 16px; }
+.tg-foot__zones + .tg-foot__end { margin-top: 32px; padding-top: 24px; border-top: 1px solid rgb(255 255 255 / .18); display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; font-size: .92rem; }
 
 /* Barre d'action mobile */
 .tg-bar { display: none; }
@@ -402,6 +405,8 @@ textarea.tg-in { min-height: 112px; resize: vertical; }
   .tg-hero .tg-btn, .tg-cta .tg-btn { width: 100%; }
   .tg-hero .tg-actions, .tg-cta .tg-actions { width: 100%; }
   .tg-opts, .tg-opts--3, .tg-form__2, .tg-cities, .tg-steps, .tg-foot__cols { grid-template-columns: minmax(0, 1fr); }
+  .tg-foot__zones span { flex-basis: 100%; }
+  .tg-foot__zones a + span { margin: 14px 0 0; }
   .tg-steps { gap: 28px; }
   .tg-facts div { padding: 22px 16px 22px 0; }
   .tg-facts div + div { padding-left: 16px; }
