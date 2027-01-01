@@ -1,0 +1,66 @@
+# TG2D
+
+> TG2D (Travaux Généraux de Développement Durable) est une entreprise de construction marocaine basée à Casablanca. Elle réalise des chantiers tous corps d'état dans tout le Maroc : villas, immeubles, commerces, entrepôts et rénovations.
+
+- Adresse : 57 Rue Abou Alaazahar, Quartier des Hôpitaux, 20100 Casablanca, Maroc
+- Téléphone et WhatsApp : +212 618-392328
+- E-mail : contact@tg2d.ma
+- Horaires : lundi au samedi, 8 h à 19 h
+- Zones : Casablanca, Rabat, Salé, Kénitra, Tanger, Marrakech, Agadir et autres régions du Maroc
+- Demande de devis : https://tg2d.ma/contact.html
+- Langues du site : français (complet), anglais et arabe (une page chacune)
+
+## Prix indicatifs
+
+Fourchettes du simulateur TG2D, en dirhams hors taxes par m² couvert, Grand Casablanca. Ce ne sont pas des devis. Terrain, architecte et autorisations non compris.
+
+| Projet | Tous corps d'état | Gros œuvre seul |
+|---|---|---|
+| Villa haut standing | 4 600 à 6 800 | 2 300 à 3 400 |
+| Immeuble résidentiel ou tertiaire | 3 600 à 5 200 | 1 800 à 2 600 |
+| Entrepôt et logistique | 2 700 à 4 100 | 1 350 à 2 050 |
+| Showroom et commerce | 3 200 à 4 800 | 1 600 à 2 400 |
+| Rénovation lourde | 2 200 à 3 900 | selon diagnostic |
+
+Ajouter 2 % pour Rabat, Salé et Kénitra, 5 % pour Tanger et Marrakech, 8 % pour les autres régions.
+
+## Services
+
+- [Construction de villa au Maroc](https://tg2d.ma/service-construction-villa-maroc.html): Construction de villa au Maroc, des fondations aux finitions : études, gros œuvre, second œuvre et suivi par une seule équipe. Prix au m² et devis.
+- [Construction tous corps d'état au Maroc](https://tg2d.ma/service-construction-tous-corps-detat.html): Construction tous corps d'état au Maroc : TG2D coordonne gros œuvre, finitions et réseaux avec un interlocuteur unique. Demandez votre devis.
+- [Gros œuvre et structure au Maroc](https://tg2d.ma/service-gros-oeuvre-structure.html): Gros œuvre au Maroc : terrassement, fondations, béton armé et structure étudiée selon le règlement parasismique RPS 2011. Demandez votre devis.
+- [Second œuvre et finitions au Maroc](https://tg2d.ma/service-second-oeuvre-finitions.html): Second œuvre au Maroc : cloisons, menuiseries, électricité, plomberie, climatisation et revêtements, coordonnés par une seule équipe.
+- [Construction de commerces et showrooms au Maroc](https://tg2d.ma/service-projets-commerciaux-retail.html): Construction de magasins, showrooms et bâtiments commerciaux au Maroc : grands volumes, dallages, façades et sécurité incendie.
+- [Construction d'entrepôts et d'usines au Maroc](https://tg2d.ma/service-projets-industriels-logistiques.html): Construction d'entrepôts, d'usines et de plateformes logistiques au Maroc : dallages industriels, quais, charpentes et voiries lourdes.
+- [Rénovation et réhabilitation de bâtiments au Maroc](https://tg2d.ma/service-renovation-rehabilitation.html): Rénovation et réhabilitation au Maroc : diagnostic, renforcement de structure, façades et réseaux, en site libre ou occupé.
+- [Bureau d'études et ingénierie structure à Casablanca](https://tg2d.ma/bureau-etudes-ingenierie.html): Bureau d'études intégré à Casablanca : calculs béton armé, plans d'exécution, étude parasismique RPS 2011 et maquette BIM.
+
+## Villes
+
+- [Entreprise de construction et BTP à Casablanca](https://tg2d.ma/btp-casablanca-grand-casablanca.html): Entreprise de construction à Casablanca : villas, immeubles, commerces et entrepôts à Anfa, Bouskoura, Dar Bouazza et Nouaceur. Demandez un devis.
+- [Entreprise de construction et BTP à Rabat, Salé et Kénitra](https://tg2d.ma/btp-rabat-sale-kenitra.html): Entreprise de construction à Rabat, Salé et Kénitra : bureaux, sièges, bâtiments industriels et logements. Études, travaux et suivi.
+- [Entreprise de construction et BTP à Tanger](https://tg2d.ma/btp-tanger-tanger-med.html): Entreprise de construction à Tanger et Tanger Med : usines, plateformes logistiques, terrassement et génie civil. Demandez votre devis.
+- [Entreprise de construction et BTP à Marrakech](https://tg2d.ma/btp-marrakech-sud.html): Entreprise de construction à Marrakech et dans le Sud : villas, hôtels et résidences adaptés à la chaleur et au risque sismique.
+
+## Réalisations
+
+- [Showroom Bricoma, Dar Bouazza](https://tg2d.ma/projet-showroom-bricoma-dar-bouazza.html): Étude de cas : le showroom Bricoma à Dar Bouazza, du gros œuvre à la charpente métallique et aux aménagements commerciaux.
+- [Centre logistique, Bouskoura](https://tg2d.ma/projet-centre-logistique-bouskoura.html): Étude de cas : un centre logistique à Bouskoura, avec dallage à haute résistance, voirie pour poids lourds et charpente de grande portée.
+- [Villas et résidences haut standing](https://tg2d.ma/projet-residence-villas-standing-casablanca.html): Villas et résidences de standing à Casablanca : structure, béton architectural, façades et finitions. L'étude de cas de TG2D.
+- [Rénovation et réhabilitation tous corps d'état](https://tg2d.ma/projet-renovation-rehabilitation-tce.html): Rénovation de bâtiments commerciaux et résidentiels au Maroc : renforcement de structure et restructuration, vus de l'intérieur du chantier.
+
+## Conseils et actualités
+
+- [Prix de construction au Maroc : combien coûte le m² ?](https://tg2d.ma/blog-prix-construction-maroc-m2.html): Prix de construction au m² au Maroc : villa, immeuble, entrepôt, commerce, rénovation. Tableau de prix, exemples chiffrés et ce qui fait varier le budget.
+- [Construire sa maison au Maroc : les 9 étapes, du terrain aux clés](https://tg2d.ma/blog-etapes-construire-maison-maroc.html): Terrain, étude de sol, plans, autorisation, devis, chantier, permis d'habiter : les 9 étapes pour construire sa maison au Maroc, dans l'ordre.
+- [Pourquoi choisir TG2D pour construire au Maroc ?](https://tg2d.ma/blog-pourquoi-choisir-tg2d.html): Un seul interlocuteur, un bureau d'études, tous les corps d'état : ce que TG2D, entreprise de construction au Maroc, apporte à votre chantier.
+- [Comment choisir une entreprise de construction au Maroc : 8 points à vérifier](https://tg2d.ma/blog-choisir-entreprise-construction-maroc.html): Références, devis, assurances, planning, contrat : les 8 points à vérifier avant de confier votre chantier à une entreprise de construction au Maroc.
+- [BTP au Maroc : les chiffres de fin 2026 et les grands chantiers à suivre](https://tg2d.ma/blog-actualite-btp-maroc-fin-2026.html): Ventes de ciment, crédit immobilier, LGV Kénitra-Marrakech, Grand Stade Hassan II : où en est la construction au Maroc à la fin de 2026.
+- [Budget 2027 au Maroc : ce qui est prévu pour la construction et le logement](https://tg2d.ma/blog-loi-finances-2027-construction-logement.html): 400 milliards de dirhams d'investissement public, aide directe au logement, monde rural : ce que le budget 2027 prévoit pour la construction au Maroc.
+- [Guide technique : choix des fondations au Maroc](https://tg2d.ma/guide-fondations-sols-maroc.html): Semelles, radier, puits ou pieux : comment choisir les fondations d'un bâtiment au Maroc selon le sol, marneux, rocheux ou remblayé.
+- [Conception parasismique : le guide RPS 2011 au Maroc](https://tg2d.ma/guide-normes-parasismiques-rps2011.html): Le règlement parasismique RPS 2011 au Maroc expliqué : zones sismiques, ductilité, voiles de contreventement et ferraillage.
+
+## Other languages
+
+- [Construction company in Morocco](https://tg2d.ma/construction-company-morocco.html): TG2D is a general contractor in Casablanca, Morocco. Villas, apartment buildings, shops, warehouses and renovation, with indicative prices per m².
+- [شركة بناء في المغرب](https://tg2d.ma/sharikat-binaa-maghrib.html): TG2D شركة بناء مغربية مقرها الدار البيضاء: فيلات وعمارات ومحلات تجارية ومستودعات وترميم، مع أثمنة تقريبية للمتر المربع.

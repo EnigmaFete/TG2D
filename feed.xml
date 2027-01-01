@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Blog TG2D : construction et BTP au Maroc</title>
+  <link>https://tg2d.ma/journal.html</link>
+  <atom:link href="https://tg2d.ma/feed.xml" rel="self" type="application/rss+xml" />
+  <description>Conseils et actualités de la construction au Maroc.</description>
+  <language>fr</language>
+  <item>
+    <title>Prix de construction au Maroc au m² en 2027</title>
+    <link>https://tg2d.ma/blog-prix-construction-maroc-m2.html</link>
+    <guid>https://tg2d.ma/blog-prix-construction-maroc-m2.html</guid>
+    <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Prix de construction au m² au Maroc : villa, immeuble, entrepôt, commerce, rénovation. Tableau de prix, exemples chiffrés et ce qui fait varier le budget.</description>
+  </item>
+  <item>
+    <title>Construire sa maison au Maroc : les 9 étapes</title>
+    <link>https://tg2d.ma/blog-etapes-construire-maison-maroc.html</link>
+    <guid>https://tg2d.ma/blog-etapes-construire-maison-maroc.html</guid>
+    <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Terrain, étude de sol, plans, autorisation, devis, chantier, permis d'habiter : les 9 étapes pour construire sa maison au Maroc, dans l'ordre.</description>
+  </item>
+  <item>
+    <title>Pourquoi choisir TG2D pour construire au Maroc ?</title>
+    <link>https://tg2d.ma/blog-pourquoi-choisir-tg2d.html</link>
+    <guid>https://tg2d.ma/blog-pourquoi-choisir-tg2d.html</guid>
+    <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Un seul interlocuteur, un bureau d'études, tous les corps d'état : ce que TG2D, entreprise de construction au Maroc, apporte à votre chantier.</description>
+  </item>
+  <item>
+    <title>Choisir une entreprise de construction au Maroc</title>
+    <link>https://tg2d.ma/blog-choisir-entreprise-construction-maroc.html</link>
+    <guid>https://tg2d.ma/blog-choisir-entreprise-construction-maroc.html</guid>
+    <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Références, devis, assurances, planning, contrat : les 8 points à vérifier avant de confier votre chantier à une entreprise de construction au Maroc.</description>
+  </item>
+  <item>
+    <title>Actualité BTP au Maroc : chiffres de fin 2026</title>
+    <link>https://tg2d.ma/blog-actualite-btp-maroc-fin-2026.html</link>
+    <guid>https://tg2d.ma/blog-actualite-btp-maroc-fin-2026.html</guid>
+    <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Ventes de ciment, crédit immobilier, LGV Kénitra-Marrakech, Grand Stade Hassan II : où en est la construction au Maroc à la fin de 2026.</description>
+  </item>
+  <item>
+    <title>Budget 2027 : construction et logement au Maroc</title>
+    <link>https://tg2d.ma/blog-loi-finances-2027-construction-logement.html</link>
+    <guid>https://tg2d.ma/blog-loi-finances-2027-construction-logement.html</guid>
+    <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+    <description>400 milliards de dirhams d'investissement public, aide directe au logement, monde rural : ce que le budget 2027 prévoit pour la construction au Maroc.</description>
+  </item>
+</channel>
+</rss>
